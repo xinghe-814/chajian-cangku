@@ -3587,6 +3587,114 @@
       "adult": true,
       "version": "1.0.1",
       "description": ""
+    },
+    {
+      "id": "com.idj.hope.jmcomic",
+      "name": "禁漫天堂",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.jmcomic.idjplugin?v=1.0.378",
+      "type": "comic",
+      "adult": true,
+      "version": "1.0.378",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.mangacopy",
+      "name": "拷貝漫畫",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.mangacopy.idjplugin?v=1.0.387",
+      "type": "comic",
+      "adult": false,
+      "version": "1.0.387",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.mangabz",
+      "name": "MangaBz",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.mangabz.idjplugin?v=1.0.433",
+      "type": "comic",
+      "adult": false,
+      "version": "1.0.433",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.manhuagui",
+      "name": "漫畫櫃",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.manhuagui.idjplugin?v=1.0.163",
+      "type": "comic",
+      "adult": false,
+      "version": "1.0.163",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.manhuaren",
+      "name": "漫畫人",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.manhuaren.idjplugin?v=1.0.441",
+      "type": "comic",
+      "adult": false,
+      "version": "1.0.441",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.mycomic",
+      "name": "MyComic",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.mycomic.idjplugin?v=1.0.292",
+      "type": "comic",
+      "adult": false,
+      "version": "1.0.292",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.zaimanhua",
+      "name": "再漫畫",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.zaimanhua.idjplugin?v=1.0.125",
+      "type": "comic",
+      "adult": false,
+      "version": "1.0.125",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.69shuba",
+      "name": "69書吧",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.69shuba.idjplugin?v=1.0.424",
+      "type": "novel",
+      "adult": false,
+      "version": "1.0.424",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.alicesw",
+      "name": "爱丽丝书屋",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.alicesw.idjplugin?v=1.0.474",
+      "type": "novel",
+      "adult": true,
+      "version": "1.0.474",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.ptwxz",
+      "name": "飄天文學",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.ptwxz.idjplugin?v=1.0.423",
+      "type": "novel",
+      "adult": false,
+      "version": "1.0.423",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.wenku8",
+      "name": "輕小說文庫",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.wenku8.idjplugin?v=1.0.425",
+      "type": "novel",
+      "adult": false,
+      "version": "1.0.425",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.gravurelab",
+      "name": "GravureLab",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.gravurelab.idjplugin?v=1.0.443",
+      "type": "comic",
+      "adult": true,
+      "version": "1.0.443",
+      "description": ""
     }
   ]
 }
