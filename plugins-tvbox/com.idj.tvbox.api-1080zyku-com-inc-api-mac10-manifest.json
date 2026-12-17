@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "id": "com.idj.tvbox.api-1080zyku-com-inc-api-mac10",
+ "name": "❤️1080ZYK",
+ "version": "1.0.0",
+ "author": {
+  "name": "TVBox 转换",
+  "contact": "https://github.com/xinghe-814/iDuanJu"
+ },
+ "description": "TVBox 采集站转换（MacCMS JSON）· api.1080zyku.com · 62 个分类 · 约 111786 部 · 成人内容",
+ "type": "video",
+ "adult": true,
+ "minAppVersion": "1.6",
+ "entry": "./com.idj.tvbox.api-1080zyku-com-inc-api-mac10-main.js",
+ "permissions": {
+  "http": [
+   "api.1080zyku.com",
+   "*.api.1080zyku.com"
+  ],
+  "media": [
+   "pic3.yzzyimg.online",
+   "*.yzzyimg.online"
+  ]
+ },
+ "capabilities": [
+  "home",
+  "category",
+  "search",
+  "detail",
+  "play"
+ ],
+ "update": {
+  "url": "https://raw.githubusercontent.com/xinghe-814/chajian-cangku/main/plugins-tvbox/com.idj.tvbox.api-1080zyku-com-inc-api-mac10-manifest.json",
+  "channel": "stable"
+ }
+}
