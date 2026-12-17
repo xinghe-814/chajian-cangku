@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "id": "com.idj.tvbox.shayuapi-com",
+ "name": "鲨鱼资源",
+ "version": "1.0.0",
+ "author": {
+  "name": "TVBox 转换",
+  "contact": "https://github.com/xinghe-814/iDuanJu"
+ },
+ "description": "TVBox 采集站转换（MacCMS JSON）· shayuapi.com · 22 个分类 · 约 295129 部 · 成人内容",
+ "type": "video",
+ "adult": true,
+ "minAppVersion": "1.6",
+ "entry": "./com.idj.tvbox.shayuapi-com-main.js",
+ "permissions": {
+  "http": [
+   "shayuapi.com",
+   "*.shayuapi.com"
+  ],
+  "media": [
+   "un.shayu260522.top",
+   "*.shayu260522.top"
+  ]
+ },
+ "capabilities": [
+  "home",
+  "category",
+  "search",
+  "detail",
+  "play"
+ ],
+ "update": {
+  "url": "https://raw.githubusercontent.com/xinghe-814/chajian-cangku/main/plugins-tvbox/com.idj.tvbox.shayuapi-com-manifest.json",
+  "channel": "stable"
+ }
+}

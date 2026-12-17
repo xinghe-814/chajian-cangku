@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "id": "com.idj.tvbox.slapibf-com",
+ "name": "森林采集",
+ "version": "1.0.0",
+ "author": {
+  "name": "TVBox 转换",
+  "contact": "https://github.com/xinghe-814/iDuanJu"
+ },
+ "description": "TVBox 采集站转换（MacCMS JSON）· slapibf.com · 42 个分类 · 约 268851 部 · 成人内容",
+ "type": "video",
+ "adult": true,
+ "minAppVersion": "1.6",
+ "entry": "./com.idj.tvbox.slapibf-com-main.js",
+ "permissions": {
+  "http": [
+   "slapibf.com",
+   "*.slapibf.com"
+  ],
+  "media": [
+   "1028.slp261028.top",
+   "*.slp261028.top"
+  ]
+ },
+ "capabilities": [
+  "home",
+  "category",
+  "search",
+  "detail",
+  "play"
+ ],
+ "update": {
+  "url": "https://raw.githubusercontent.com/xinghe-814/chajian-cangku/main/plugins-tvbox/com.idj.tvbox.slapibf-com-manifest.json",
+  "channel": "stable"
+ }
+}
