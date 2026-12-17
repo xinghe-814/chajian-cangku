@@ -2562,12 +2562,12 @@
     },
     {
       "id": "com.idj.ext.hgaidj",
-      "name": "黄果AI短剧",
-      "version": "1.0.0",
+      "name": "黄果AV片库",
+      "version": "1.0.2",
       "type": "video",
       "adult": true,
-      "description": "黄果AI短剧（hgaidjzun.lol）。分类按原 py 从首页 hunt 链接解析（解析不到时用原 py 的 12 个固定分类兜底，不删减），服务端渲染 HTML 列表/详情/搜索；详情页取标题/封面/简介，播放页取 playUrl 单线路「在线播放」单集结构与原 py 一致；主清单在 play 内预解析到子清单。流与封面均为多 CDN 轮换域名，清单按实测根域以 *. 形态覆盖。由内置 py 蜘蛛改写。",
-      "manifest": "https://idjsrc.web.zaka.live/packages/com.idj.ext.hgaidj.idjplugin"
+      "description": "黄果AV片库（hgaidjzun.lol，备用镜像 xynvpcx1001.buzz）。国产自拍/偷拍/传媒、日本有码/无码、中文字幕、人妻熟女、主播大秀、网曝黑料等 34 个站点官方分类，列表/搜索走 /hunt 接口并解析分页控件判断是否还有下一页；详情一次请求 /play/id/<id> 取标题、封面、简介、分类与 playUrl，主清单在 play 内预解析到子清单；流与封面为多 CDN 轮换域名，权限按实测根域以 *. 形态覆盖。1.0.1：改名为「黄果AV片库」（站点内容为综合成人视频，不是 AI 短剧，原名与内容/分类不符）；分类改为固定白名单，不再把首页热词标签当分类（原版会抓出 60+ 条标签，含大量无关及违规标题）；翻页改用分页控件判断（原版 hasMore 恒为 true，翻到底后无限重复最后一页）；搜索改走 /hunt/<关键词>（原版少 .html、只有 30 条且不支持翻页）；详情合并为单次请求并补全封面 JSON-LD 字段、简介去噪、面包屑分类写入 tags；播放/封面域名权限由 14 条扩到实测 92 个域名的根域+子域；主域不通自动切镜像；429/5xx 退避重试。1.0.2：自托管到作者仓库（包地址与更新地址改为本仓库 plugins-custom/，不再指向 Zaka 原版）；新增内容过滤：列表/搜索/详情标题含未成年相关关键词（幼女/萝莉/未成年/高中生/初中生/小学生/校园/学生妹/女学生等 36 个词）直接隐藏，搜索词含这些词直接返回空结果。",
+      "manifest": "https://raw.githubusercontent.com/xinghe-814/chajian-cangku/main/plugins-custom/com.idj.ext.hgaidj.idjplugin"
     },
     {
       "id": "com.idj.ext.huangguomanju",
