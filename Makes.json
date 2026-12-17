@@ -3416,6 +3416,42 @@
       "adult": true,
       "version": "1.0.4",
       "description": ""
+    },
+    {
+      "id": "com.zjuhe.comic.lisiku",
+      "name": "丽丝库",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/zjuhe/com.zjuhe.comic.lisiku.idjplugin",
+      "type": "comic",
+      "adult": true,
+      "version": "1.0.2",
+      "description": ""
+    },
+    {
+      "id": "com.zjuhe.comic.youwu",
+      "name": "尤物丧志",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/zjuhe/com.zjuhe.comic.youwu.idjplugin",
+      "type": "comic",
+      "adult": true,
+      "version": "1.0.2",
+      "description": ""
+    },
+    {
+      "id": "com.zjuhe.comic.tuzac",
+      "name": "图宅 Tuzac",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/zjuhe/com.zjuhe.comic.tuzac.idjplugin",
+      "type": "comic",
+      "adult": true,
+      "version": "1.0.2",
+      "description": ""
+    },
+    {
+      "id": "com.idj.bundled.javdb",
+      "name": "JavDB",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/zjuhe/com.idj.bundled.javdb.idjplugin",
+      "type": "shortdrama",
+      "adult": true,
+      "version": "1.0.1",
+      "description": ""
     }
   ]
 }
