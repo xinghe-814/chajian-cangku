@@ -23,11 +23,11 @@
     {
       "id": "com.idj.bundled.jm18comic",
       "name": "18comic 禁漫",
-      "version": "1.0.1",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/official74/jm18comic.idjplugin?v=1.0.2",
       "type": "comic",
       "adult": true,
-      "description": "18comic（禁漫天堂）中文成人漫画。自动轮换镜像（发布页 jmcomicgo.org），Cloudflare 在本插件独立的隐藏网页里验证，图片分段由 App 原生还原。",
-      "manifest": "https://idjsrc.web.zaka.live/packages/com.idj.bundled.jm18comic.idjplugin"
+      "version": "1.0.2",
+      "description": ""
     },
     {
       "id": "com.idj.ext.jin18",
@@ -133,11 +133,11 @@
     {
       "id": "com.idj.bundled.tx634",
       "name": "634影视",
-      "version": "1.1.2",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/official74/com.idj.bundled.tx634.idjplugin?v=1.1.3",
       "type": "video",
       "adult": true,
-      "description": "634.tv：12 分区、排序筛选、搜索联想、多线路按码率择优 ｜ 18+",
-      "manifest": "https://idjsrc.web.zaka.live/packages/com.idj.bundled.tx634.idjplugin"
+      "version": "1.1.3",
+      "description": ""
     },
     {
       "id": "com.idj.ext.6789ysw",
@@ -167,22 +167,22 @@
       "manifest": "https://idjsrc.web.zaka.live/packages/com.idj.bundled.6chua.idjplugin"
     },
     {
-      "adult": true,
-      "description": "911爆料：首页、今日大瓜、正文图文与多视频卡片、搜索和 HLS 播放。",
       "id": "com.idj.911bl",
-      "manifest": "https://idjsrc.web.zaka.live/packages/com.idj.911bl.idjplugin",
       "name": "911爆料",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/official74/911bl.idjplugin?v=1.0.13",
       "type": "video",
-      "version": "1.0.12"
+      "adult": true,
+      "version": "1.0.13",
+      "description": ""
     },
     {
       "id": "com.idj.bundled.91porn",
       "name": "91Porn",
-      "version": "1.0.18",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/official74/91porn.idjplugin?v=1.0.19",
       "type": "video",
       "adult": true,
-      "description": "91Porn 视频列表、分类、搜索、账号状态与播放地址解析。",
-      "manifest": "https://idjsrc.web.zaka.live/packages/com.idj.bundled.91porn.idjplugin"
+      "version": "1.0.19",
+      "description": ""
     },
     {
       "id": "com.idj.ext.porna91",
@@ -376,11 +376,11 @@
     {
       "id": "com.iduanju.hp.camwhoresbay-recording",
       "name": "CamwhoresBay 亚洲录播",
-      "version": "1.0.0",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/official74/hp-camwhoresbay-recording.idjplugin?v=1.0.1",
       "type": "video",
       "adult": true,
-      "description": "韩国、日本与中国主播录播，支持搜索和 MP4 播放 ｜ 来源：github.com/twobirdsfly/Hentai-Park",
-      "manifest": "https://idjsrc.web.zaka.live/packages/com.iduanju.hp.camwhoresbay-recording.idjplugin"
+      "version": "1.0.1",
+      "description": ""
     },
     {
       "id": "com.idj.ext.ckzy",
@@ -394,20 +394,20 @@
     {
       "id": "com.iduanju.hp.cosplaytele",
       "name": "CosplayTele",
-      "version": "1.0.1",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/official74/hp-cosplaytele.idjplugin?v=1.0.2",
       "type": "comic",
       "adult": true,
-      "description": "CosplayTele（源自 Hentai-Park，含 18+ 内容） ｜ 来源：github.com/twobirdsfly/Hentai-Park",
-      "manifest": "https://idjsrc.web.zaka.live/packages/com.iduanju.hp.cosplaytele.idjplugin"
+      "version": "1.0.2",
+      "description": ""
     },
     {
       "id": "com.iduanju.hp.danbooru",
       "name": "Danbooru",
-      "version": "1.0.0",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/official74/hp-danbooru.idjplugin?v=1.0.1",
       "type": "comic",
       "adult": true,
-      "description": "二次元图片图集，保留站内安全、擦边与 R18 分级 ｜ 来源：github.com/twobirdsfly/Hentai-Park",
-      "manifest": "https://idjsrc.web.zaka.live/packages/com.iduanju.hp.danbooru.idjplugin"
+      "version": "1.0.1",
+      "description": ""
     },
     {
       "id": "com.idj.ext.dsav",
@@ -421,11 +421,11 @@
     {
       "id": "com.iduanju.hp.ehentai",
       "name": "E-Hentai",
-      "version": "1.0.0",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/official74/hp-ehentai.idjplugin?v=1.0.1",
       "type": "comic",
       "adult": true,
-      "description": "历史最悠久的画廊站，标签体系完善；登录后可切换里站 ExHentai ｜ 来源：github.com/twobirdsfly/Hentai-Park",
-      "manifest": "https://idjsrc.web.zaka.live/packages/com.iduanju.hp.ehentai.idjplugin"
+      "version": "1.0.1",
+      "description": ""
     },
     {
       "id": "com.idj.bundled.eporner",
@@ -439,11 +439,11 @@
     {
       "id": "com.iduanju.hp.eroasmr",
       "name": "EroASMR",
-      "version": "1.0.0",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/official74/hp-eroasmr.idjplugin?v=1.0.1",
       "type": "video",
       "adult": true,
-      "description": "真人 ASMR 视频，支持浏览和搜索 ｜ 来源：github.com/twobirdsfly/Hentai-Park",
-      "manifest": "https://idjsrc.web.zaka.live/packages/com.iduanju.hp.eroasmr.idjplugin"
+      "version": "1.0.1",
+      "description": ""
     },
     {
       "id": "com.idj.ext.evojav",
@@ -457,20 +457,20 @@
     {
       "id": "com.iduanju.hp.fyptt",
       "name": "Fyptt",
-      "version": "1.0.0",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/official74/hp-fyptt.idjplugin?v=1.0.1",
       "type": "shortdrama",
       "adult": true,
-      "description": "竖屏短视频，支持连续播放和搜索 ｜ 来源：github.com/twobirdsfly/Hentai-Park",
-      "manifest": "https://idjsrc.web.zaka.live/packages/com.iduanju.hp.fyptt.idjplugin"
+      "version": "1.0.1",
+      "description": ""
     },
     {
       "id": "com.iduanju.hp.gelbooru",
       "name": "Gelbooru",
-      "version": "1.0.0",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/official74/hp-gelbooru.idjplugin?v=1.0.1",
       "type": "comic",
       "adult": true,
-      "description": "成人美图画廊，支持评分排序、搜索与原图 ｜ 来源：github.com/twobirdsfly/Hentai-Park",
-      "manifest": "https://idjsrc.web.zaka.live/packages/com.iduanju.hp.gelbooru.idjplugin"
+      "version": "1.0.1",
+      "description": ""
     },
     {
       "id": "com.idj.ext.getav",
@@ -493,11 +493,11 @@
     {
       "id": "com.iduanju.hp.hanime",
       "name": "Hanime.tv",
-      "version": "1.0.0",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/official74/hp-hanime.idjplugin?v=1.0.1",
       "type": "video",
       "adult": true,
-      "description": "里番目录、排行与搜索；支持应用内多清晰度播放 ｜ 来源：github.com/twobirdsfly/Hentai-Park",
-      "manifest": "https://idjsrc.web.zaka.live/packages/com.iduanju.hp.hanime.idjplugin"
+      "version": "1.0.1",
+      "description": ""
     },
     {
       "id": "com.idj.bundled.hanime1",
@@ -520,11 +520,11 @@
     {
       "id": "com.iduanju.hp.hentaihaven",
       "name": "HentaiHaven",
-      "version": "1.0.0",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/official74/hp-hentaihaven.idjplugin?v=1.0.1",
       "type": "video",
       "adult": true,
-      "description": "里番目录、搜索与 HLS 播放 ｜ 来源：github.com/twobirdsfly/Hentai-Park",
-      "manifest": "https://idjsrc.web.zaka.live/packages/com.iduanju.hp.hentaihaven.idjplugin"
+      "version": "1.0.1",
+      "description": ""
     },
     {
       "id": "com.idj.ext.herexxx",
@@ -592,20 +592,20 @@
     {
       "id": "com.iduanju.hp.iwara",
       "name": "Iwara",
-      "version": "1.0.0",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/official74/hp-iwara.idjplugin?v=1.0.1",
       "type": "video",
       "adult": true,
-      "description": "动画与创作视频，支持搜索、分级与多清晰度播放 ｜ 来源：github.com/twobirdsfly/Hentai-Park",
-      "manifest": "https://idjsrc.web.zaka.live/packages/com.iduanju.hp.iwara.idjplugin"
+      "version": "1.0.1",
+      "description": ""
     },
     {
       "id": "com.iduanju.hp.ixxx",
       "name": "iXXX",
-      "version": "1.0.0",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/official74/hp-ixxx.idjplugin?v=1.0.1",
       "type": "video",
       "adult": true,
-      "description": "综合成人视频搜索，常见来源优先原生播放，其他来源使用网页播放 ｜ 来源：github.com/twobirdsfly/Hentai-Park",
-      "manifest": "https://idjsrc.web.zaka.live/packages/com.iduanju.hp.ixxx.idjplugin"
+      "version": "1.0.1",
+      "description": ""
     },
     {
       "id": "com.idj.bundled.jable",
@@ -777,11 +777,11 @@
     {
       "id": "com.iduanju.hp.koreanbj-recording",
       "name": "KoreanBJ.club 录播",
-      "version": "1.0.0",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/official74/hp-koreanbj-recording.idjplugin?v=1.0.1",
       "type": "video",
       "adult": true,
-      "description": "韩国主播录播，支持热门、分页、搜索与原生播放 ｜ 来源：github.com/twobirdsfly/Hentai-Park",
-      "manifest": "https://idjsrc.web.zaka.live/packages/com.iduanju.hp.koreanbj-recording.idjplugin"
+      "version": "1.0.1",
+      "description": ""
     },
     {
       "id": "com.idj.bundled.manga18fx",
@@ -795,11 +795,11 @@
     {
       "id": "com.iduanju.comic.mangadex",
       "name": "MangaDex",
-      "version": "1.0.1",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/official74/mangadex.idjplugin?v=1.0.2",
       "type": "comic",
       "adult": false,
-      "description": "MangaDex 官方公开 API · 仅全年龄/轻度分级 · 中文与英文章节",
-      "manifest": "https://idjsrc.web.zaka.live/packages/com.iduanju.comic.mangadex.idjplugin"
+      "version": "1.0.2",
+      "description": ""
     },
     {
       "id": "com.idj.ext.memojav",
@@ -831,20 +831,20 @@
     {
       "id": "com.iduanju.hp.nhentai",
       "name": "nhentai",
-      "version": "1.0.0",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/official74/hp-nhentai.idjplugin?v=1.0.1",
       "type": "comic",
       "adult": true,
-      "description": "海量同人志，官方 API，支持标签语法与语言过滤 ｜ 来源：github.com/twobirdsfly/Hentai-Park",
-      "manifest": "https://idjsrc.web.zaka.live/packages/com.iduanju.hp.nhentai.idjplugin"
+      "version": "1.0.1",
+      "description": ""
     },
     {
       "id": "com.iduanju.hp.nudecosplay",
       "name": "NudeCosplay",
-      "version": "1.0.1",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/official74/hp-nudecosplay.idjplugin?v=1.0.2",
       "type": "comic",
       "adult": true,
-      "description": "NudeCosplay（源自 Hentai-Park，含 18+ 内容） ｜ 来源：github.com/twobirdsfly/Hentai-Park",
-      "manifest": "https://idjsrc.web.zaka.live/packages/com.iduanju.hp.nudecosplay.idjplugin"
+      "version": "1.0.2",
+      "description": ""
     },
     {
       "id": "com.idj.ext.okxxx",
@@ -885,29 +885,29 @@
     {
       "id": "com.iduanju.hp.pixibb",
       "name": "PixiBB",
-      "version": "1.0.1",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/official74/hp-pixibb.idjplugin?v=1.0.2",
       "type": "comic",
       "adult": true,
-      "description": "PixiBB（源自 Hentai-Park，含 18+ 内容） ｜ 来源：github.com/twobirdsfly/Hentai-Park",
-      "manifest": "https://idjsrc.web.zaka.live/packages/com.iduanju.hp.pixibb.idjplugin"
+      "version": "1.0.2",
+      "description": ""
     },
     {
       "id": "com.iduanju.hp.popkontv-recording",
       "name": "PopkonTV 录播",
-      "version": "1.0.0",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/official74/hp-popkontv-recording.idjplugin?v=1.0.1",
       "type": "video",
       "adult": true,
-      "description": "韩国主播录播，支持推荐、分页与 MP4 播放 ｜ 来源：github.com/twobirdsfly/Hentai-Park",
-      "manifest": "https://idjsrc.web.zaka.live/packages/com.iduanju.hp.popkontv-recording.idjplugin"
+      "version": "1.0.1",
+      "description": ""
     },
     {
       "id": "com.iduanju.hp.popkontv-shortvideo",
       "name": "PopkonTV 短视频",
-      "version": "1.0.0",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/official74/hp-popkontv-shortvideo.idjplugin?v=1.0.1",
       "type": "shortdrama",
       "adult": true,
-      "description": "韩国主播短视频，支持推荐、分页与 MP4 播放 ｜ 来源：github.com/twobirdsfly/Hentai-Park",
-      "manifest": "https://idjsrc.web.zaka.live/packages/com.iduanju.hp.popkontv-shortvideo.idjplugin"
+      "version": "1.0.1",
+      "description": ""
     },
     {
       "id": "com.idj.bundled.pornhub",
@@ -921,20 +921,20 @@
     {
       "id": "com.iduanju.hp.shorties",
       "name": "Pornhub Shorties",
-      "version": "1.0.0",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/official74/hp-shorties.idjplugin?v=1.0.1",
       "type": "shortdrama",
       "adult": true,
-      "description": "竖屏短视频推荐，上下滑动连续播放 ｜ 来源：github.com/twobirdsfly/Hentai-Park",
-      "manifest": "https://idjsrc.web.zaka.live/packages/com.iduanju.hp.shorties.idjplugin"
+      "version": "1.0.1",
+      "description": ""
     },
     {
       "id": "com.iduanju.hp.pornpics",
       "name": "PornPics",
-      "version": "1.0.0",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/official74/hp-pornpics.idjplugin?v=1.0.1",
       "type": "comic",
       "adult": true,
-      "description": "国际写真图集，支持评分榜、热门、搜索与整套原图阅读 ｜ 来源：github.com/twobirdsfly/Hentai-Park",
-      "manifest": "https://idjsrc.web.zaka.live/packages/com.iduanju.hp.pornpics.idjplugin"
+      "version": "1.0.1",
+      "description": ""
     },
     {
       "id": "com.idj.ext.porntube",
@@ -966,11 +966,11 @@
     {
       "id": "com.iduanju.hp.redgifs",
       "name": "RedGifs",
-      "version": "1.0.0",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/official74/hp-redgifs.idjplugin?v=1.0.1",
       "type": "shortdrama",
       "adult": true,
-      "description": "短视频热门、搜索与 MP4 播放 ｜ 来源：github.com/twobirdsfly/Hentai-Park",
-      "manifest": "https://idjsrc.web.zaka.live/packages/com.iduanju.hp.redgifs.idjplugin"
+      "version": "1.0.1",
+      "description": ""
     },
     {
       "id": "com.idj.bundled.redtube",
@@ -993,11 +993,11 @@
     {
       "id": "com.iduanju.hp.rule34video",
       "name": "Rule34Video",
-      "version": "1.0.0",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/official74/hp-rule34video.idjplugin?v=1.0.1",
       "type": "video",
       "adult": true,
-      "description": "同人动画与游戏角色短片，支持评分榜、搜索和多清晰度 MP4 ｜ 来源：github.com/twobirdsfly/Hentai-Park",
-      "manifest": "https://idjsrc.web.zaka.live/packages/com.iduanju.hp.rule34video.idjplugin"
+      "version": "1.0.1",
+      "description": ""
     },
     {
       "id": "com.idj.ext.senzuri",
@@ -1038,11 +1038,11 @@
     {
       "id": "com.iduanju.hp.spankbang",
       "name": "SpankBang",
-      "version": "1.0.0",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/official74/hp-spankbang.idjplugin?v=1.0.1",
       "type": "video",
       "adult": true,
-      "description": "综合成人视频，支持推荐、搜索与多清晰度MP4；站点验证在后台处理 ｜ 来源：github.com/twobirdsfly/Hentai-Park",
-      "manifest": "https://idjsrc.web.zaka.live/packages/com.iduanju.hp.spankbang.idjplugin"
+      "version": "1.0.1",
+      "description": ""
     },
     {
       "id": "com.idj.bundled.ssis",
@@ -1067,11 +1067,11 @@
     {
       "id": "com.pojiaai.subvod",
       "name": "SUB影视",
-      "version": "1.1.3",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/official74/subvod.idjplugin?v=1.1.4",
       "type": "shortdrama",
       "adult": false,
-      "description": "短剧聚合站：首页、分类、搜索、详情、播放",
-      "manifest": "https://idjsrc.web.zaka.live/packages/com.pojiaai.subvod.idjplugin"
+      "version": "1.1.4",
+      "description": ""
     },
     {
       "id": "com.idj.ext.supjav",
@@ -1085,11 +1085,11 @@
     {
       "id": "com.iduanju.hp.swag-shortvideo",
       "name": "SWAG 短视频",
-      "version": "1.0.0",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/official74/hp-swag-shortvideo.idjplugin?v=1.0.1",
       "type": "shortdrama",
       "adult": true,
-      "description": "台湾与日本成人短视频，支持原生播放 ｜ 来源：github.com/twobirdsfly/Hentai-Park",
-      "manifest": "https://idjsrc.web.zaka.live/packages/com.iduanju.hp.swag-shortvideo.idjplugin"
+      "version": "1.0.1",
+      "description": ""
     },
     {
       "id": "com.idj.ext.swagr",
@@ -1130,20 +1130,20 @@
     {
       "id": "com.iduanju.hp.thumbzilla",
       "name": "Thumbzilla",
-      "version": "1.0.0",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/official74/hp-thumbzilla.idjplugin?v=1.0.1",
       "type": "video",
       "adult": true,
-      "description": "成人视频，支持热门、搜索和多清晰度 MP4 播放 ｜ 来源：github.com/twobirdsfly/Hentai-Park",
-      "manifest": "https://idjsrc.web.zaka.live/packages/com.iduanju.hp.thumbzilla.idjplugin"
+      "version": "1.0.1",
+      "description": ""
     },
     {
       "id": "com.iduanju.hp.tikporn",
       "name": "Tik.porn",
-      "version": "1.0.0",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/official74/hp-tikporn.idjplugin?v=1.0.1",
       "type": "shortdrama",
       "adult": true,
-      "description": "竖屏短视频推荐，支持连续播放和搜索 ｜ 来源：github.com/twobirdsfly/Hentai-Park",
-      "manifest": "https://idjsrc.web.zaka.live/packages/com.iduanju.hp.tikporn.idjplugin"
+      "version": "1.0.1",
+      "description": ""
     },
     {
       "id": "com.idj.ext.tokyomotion",
@@ -1166,11 +1166,11 @@
     {
       "id": "com.iduanju.hp.tubesafari",
       "name": "TubeSafari",
-      "version": "1.0.0",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/official74/hp-tubesafari.idjplugin?v=1.0.1",
       "type": "video",
       "adult": true,
-      "description": "综合成人视频搜索，常见来源优先原生播放，其他来源使用网页播放 ｜ 来源：github.com/twobirdsfly/Hentai-Park",
-      "manifest": "https://idjsrc.web.zaka.live/packages/com.iduanju.hp.tubesafari.idjplugin"
+      "version": "1.0.1",
+      "description": ""
     },
     {
       "id": "com.idj.ext.utube",
@@ -1229,11 +1229,11 @@
     {
       "id": "com.iduanju.hp.xlovecam",
       "name": "XloveCam",
-      "version": "1.0.0",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/official74/hp-xlovecam.idjplugin?v=1.0.1",
       "type": "video",
       "adult": true,
-      "description": "公开直播间 ｜ 来源：github.com/twobirdsfly/Hentai-Park",
-      "manifest": "https://idjsrc.web.zaka.live/packages/com.iduanju.hp.xlovecam.idjplugin"
+      "version": "1.0.1",
+      "description": ""
     },
     {
       "id": "com.idj.bundled.xnxx",
@@ -1267,11 +1267,11 @@
     {
       "id": "com.iduanju.hp.yandere",
       "name": "yande.re",
-      "version": "1.0.0",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/official74/hp-yandere.idjplugin?v=1.0.1",
       "type": "comic",
       "adult": true,
-      "description": "成人插画图库，支持评分排序、搜索与原图 ｜ 来源：github.com/twobirdsfly/Hentai-Park",
-      "manifest": "https://idjsrc.web.zaka.live/packages/com.iduanju.hp.yandere.idjplugin"
+      "version": "1.0.1",
+      "description": ""
     },
     {
       "id": "com.idj.ext.yesporn",
@@ -1470,11 +1470,11 @@
     {
       "id": "com.iduanju.comic.baozimh",
       "name": "包子漫画",
-      "version": "1.0.1",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/official74/baozimh.idjplugin?v=1.0.2",
       "type": "comic",
       "adult": false,
-      "description": "国漫 / 日漫 / 韩漫中文漫画源（多镜像自动回退）",
-      "manifest": "https://idjsrc.web.zaka.live/packages/com.iduanju.comic.baozimh.idjplugin"
+      "version": "1.0.2",
+      "description": ""
     },
     {
       "id": "com.idj.bundled.hudie",
@@ -1790,11 +1790,11 @@
     {
       "id": "com.iduanju.video.thdh",
       "name": "探花视频",
-      "version": "1.0.1",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/official74/thdh.idjplugin?v=1.0.2",
       "type": "video",
       "adult": true,
-      "description": "探花视频（thdh.cc 系）：全量 CDN 封面镜像、真实 HLS 画质解析与干净无广告多线路直连",
-      "manifest": "https://idjsrc.web.zaka.live/packages/com.iduanju.video.thdh.idjplugin"
+      "version": "1.0.2",
+      "description": ""
     },
     {
       "id": "com.idj.ext.km2",
@@ -2015,11 +2015,11 @@
     {
       "id": "com.iduanju.manwa",
       "name": "漫蛙漫画",
-      "version": "1.0.0",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/official74/manwa.idjplugin?v=1.0.1",
       "type": "comic",
       "adult": true,
-      "description": "漫蛙漫画（fuwbm.cc / manwaup.cc 镜像）：最近更新、分类筛选、榜单、搜索、章节阅读。章节图片由 App 原生 AES-128-CBC 解密。",
-      "manifest": "https://idjsrc.web.zaka.live/packages/com.iduanju.manwa.idjplugin"
+      "version": "1.0.1",
+      "description": ""
     },
     {
       "id": "com.idj.ext.chaoliu",
@@ -2160,11 +2160,11 @@
     {
       "id": "com.iduanju.novel.fanqie",
       "name": "番茄小说",
-      "version": "1.0.1",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/official74/fanqie.idjplugin?v=1.0.2",
       "type": "novel",
       "adult": false,
-      "description": "番茄小说官网（fanqienovel.com）只读源：书城推荐、排行榜、详情、目录与正文；正文的字体混淆在插件内解码",
-      "manifest": "https://idjsrc.web.zaka.live/packages/com.iduanju.novel.fanqie.idjplugin"
+      "version": "1.0.2",
+      "description": ""
     },
     {
       "id": "com.idj.ext.kankux",
@@ -2259,11 +2259,11 @@
     {
       "id": "com.iduanju.hongguo",
       "name": "红果短剧",
-      "version": "2.0.24",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/official74/hongguo.idjplugin?v=2.0.25",
       "type": "shortdrama",
       "adult": false,
-      "description": "红果免费短剧完整版：全维度榜单与筛选、搜索与联想、剧星榜与演员主页、多季切换、官方弹幕、扫码登录与云端同步",
-      "manifest": "https://my-name-is-alan.github.io/idj-plugins/packages/hongguo.idjplugin"
+      "version": "2.0.25",
+      "description": ""
     },
     {
       "id": "com.idj.ext.honglouzy",
@@ -2295,11 +2295,11 @@
     {
       "id": "com.iduanju.hp.wnacg",
       "name": "绅士漫画",
-      "version": "1.0.0",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/official74/hp-wnacg.idjplugin?v=1.0.2",
       "type": "comic",
       "adult": true,
-      "description": "汉化漫画与图集，支持多话合集和自动切换线路 ｜ 来源：github.com/twobirdsfly/Hentai-Park",
-      "manifest": "https://idjsrc.web.zaka.live/packages/com.iduanju.hp.wnacg.idjplugin"
+      "version": "1.0.2",
+      "description": ""
     },
     {
       "adult": true,
@@ -2313,11 +2313,11 @@
     {
       "id": "com.iduanju.music.netease",
       "name": "网易云音乐",
-      "version": "1.0.1",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/official74/music-netease.idjplugin?v=1.0.2",
       "type": "music",
       "adult": false,
-      "description": "网易云音乐外部插件：搜歌、官方榜单、推荐歌单、日推与私人 FM、歌手/专辑、歌词翻译、扫码/网页登录与云歌单同步",
-      "manifest": "https://idjsrc.web.zaka.live/packages/com.iduanju.music.netease.idjplugin"
+      "version": "1.0.2",
+      "description": ""
     },
     {
       "id": "com.idj.ext.sc123jf",
@@ -2340,20 +2340,20 @@
     {
       "id": "com.iduanju.hp.rouvideo",
       "name": "肉视频",
-      "version": "1.0.0",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/official74/hp-rouvideo.idjplugin?v=1.0.1",
       "type": "video",
       "adult": true,
-      "description": "成人视频库，支持分类、搜索与原生 HLS 播放 ｜ 来源：github.com/twobirdsfly/Hentai-Park",
-      "manifest": "https://idjsrc.web.zaka.live/packages/com.iduanju.hp.rouvideo.idjplugin"
+      "version": "1.0.1",
+      "description": ""
     },
     {
       "id": "com.iduanju.hp.rouvideo-drama",
       "name": "肉视频短剧",
-      "version": "1.0.0",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/official74/hp-rouvideo-drama.idjplugin?v=1.0.1",
       "type": "shortdrama",
       "adult": true,
-      "description": "AI短剧，支持推荐、搜索和分集播放 ｜ 来源：github.com/twobirdsfly/Hentai-Park",
-      "manifest": "https://idjsrc.web.zaka.live/packages/com.iduanju.hp.rouvideo-drama.idjplugin"
+      "version": "1.0.1",
+      "description": ""
     },
     {
       "id": "com.idj.bundled.seht",
@@ -2426,11 +2426,11 @@
     {
       "id": "com.iduanju.shanekids",
       "name": "超短剧",
-      "version": "1.0.0",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/official74/shanekids.idjplugin?v=1.0.1",
       "type": "shortdrama",
       "adult": true,
-      "description": "超短剧 · 短剧聚合站：explore/标签/搜索/详情/播放。POST /api/play 取链，从分片反推公开 CDN 目录免鉴权播放。",
-      "manifest": "https://idjsrc.web.zaka.live/packages/com.iduanju.shanekids.idjplugin"
+      "version": "1.0.1",
+      "description": ""
     },
     {
       "id": "com.idj.bundled.footballlive",
@@ -3384,38 +3384,38 @@
     {
       "id": "com.pojiaai.duanjutv",
       "name": "短剧TV",
-      "version": "1.0.0",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/official74/duanjutv.idjplugin?v=1.0.1",
       "type": "shortdrama",
       "adult": false,
-      "description": "短剧聚合站：分类/搜索/详情/播放",
-      "manifest": "https://my-name-is-alan.github.io/idj-plugins/packages/duanjutv.idjplugin"
+      "version": "1.0.1",
+      "description": ""
     },
     {
       "id": "com.pojiaai.duanjujui",
       "name": "短剧剧",
-      "version": "1.0.0",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/official74/duanjujui.idjplugin?v=1.0.1",
       "type": "shortdrama",
       "adult": false,
-      "description": "短剧聚合站：首页/分类/搜索/详情/播放",
-      "manifest": "https://my-name-is-alan.github.io/idj-plugins/packages/duanjujui.idjplugin"
+      "version": "1.0.1",
+      "description": ""
     },
     {
       "id": "com.iduanju.video.kanju",
       "name": "看剧AI",
-      "version": "1.0.2",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/official74/kanju.idjplugin?v=1.0.3",
       "type": "video",
       "adult": false,
-      "description": "kanju.ai 影视聚合源：推荐/分类/多维筛选/搜索/联想/详情/4K及官方多线路解析播放与分片弹幕。",
-      "manifest": "https://my-name-is-alan.github.io/idj-plugins/packages/kanju.idjplugin"
+      "version": "1.0.3",
+      "description": ""
     },
     {
       "id": "com.iduanju.video.kanju.adult",
       "name": "看剧AI · 午夜剧场",
-      "version": "1.0.3",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/official74/kanju-adult.idjplugin?v=1.0.4",
       "type": "video",
       "adult": true,
-      "description": "kanju.ai 午夜剧场（伦理区）：动态片单、伦理影片多维筛选（地区/年份/排序/动漫分类）、搜索与历史片单。",
-      "manifest": "https://my-name-is-alan.github.io/idj-plugins/packages/kanju-adult.idjplugin"
+      "version": "1.0.4",
+      "description": ""
     }
   ]
 }
