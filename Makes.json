@@ -106,11 +106,11 @@
     {
       "id": "com.idj.bundled.51duanju",
       "name": "51短剧",
-      "version": "1.0.10",
+      "version": "1.0.11",
       "type": "video",
       "adult": true,
-      "description": "51短剧：入口 51dj20.com 跳转线路 aa/ab/ac.dtfjefgfr.cc；详情 /video/{id}/，第2集起 /video/{id}/ep-{n}/。",
-      "manifest": "https://idjsrc.web.zaka.live/packages/com.idj.bundled.51duanju.idjplugin"
+      "description": "51短剧：入口 51dj20.com 跳转线路 aa/ab/ac.dtfjefgfr.cc；详情 /video/{id}/，第2集起 /video/{id}/ep-{n}/。1.0.11（自托管版）：新增备用线路 ab.eebvuvwl.cc（与 aa/ab/ac.dtfjefgfr.cc 同站同库，实测首页/分类/详情/播放均可走新线路；三条原线路不可用时自动切到新线路，播放兜底地址也改走实际可用的线路，不再写死 aa）；包地址与更新地址改为作者仓库 plugins-custom/。",
+      "manifest": "https://raw.githubusercontent.com/xinghe-814/chajian-cangku/main/plugins-custom/com.idj.bundled.51duanju.idjplugin"
     },
     {
       "id": "com.idj.bundled.heiliao51",
