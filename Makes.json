@@ -3470,6 +3470,123 @@
       "adult": false,
       "version": "1.0.1",
       "description": ""
+    },
+    {
+      "id": "com.idj.cg.chiguaquanjiatong",
+      "name": "吃瓜全家桶",
+      "manifest": "https://cdn.jsdelivr.net/gh/9889680-pixel/iduanju-plugins@main/hamo-hawk/chiguaquanjiatong.idjplugin?v=1.0.1",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.1",
+      "description": ""
+    },
+    {
+      "id": "com.idj.cg.chiguawang",
+      "name": "吃瓜网",
+      "manifest": "https://cdn.jsdelivr.net/gh/9889680-pixel/iduanju-plugins@main/hamo-hawk/chiguawang.idjplugin?v=1.0.1",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.1",
+      "description": ""
+    },
+    {
+      "id": "com.idj.bundled.chigua51",
+      "name": "51吃瓜",
+      "manifest": "https://cdn.jsdelivr.net/gh/9889680-pixel/iduanju-plugins@main/hamo-hawk/51cg2.idjplugin?v=1.0.14",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.14",
+      "description": ""
+    },
+    {
+      "id": "com.idj.cg.57chigua",
+      "name": "57吃瓜",
+      "manifest": "https://cdn.jsdelivr.net/gh/9889680-pixel/iduanju-plugins@main/hamo-hawk/57chigua.idjplugin?v=1.0.1",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.1",
+      "description": ""
+    },
+    {
+      "id": "com.idj.cg.91chigua",
+      "name": "91吃瓜",
+      "manifest": "https://cdn.jsdelivr.net/gh/9889680-pixel/iduanju-plugins@main/hamo-hawk/91chigua.idjplugin?v=1.0.1",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.1",
+      "description": ""
+    },
+    {
+      "id": "com.idj.cg.718chigua",
+      "name": "718吃瓜",
+      "manifest": "https://cdn.jsdelivr.net/gh/9889680-pixel/iduanju-plugins@main/hamo-hawk/718chigua.idjplugin?v=1.0.1",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.1",
+      "description": ""
+    },
+    {
+      "id": "com.idj.cg.1024cg",
+      "name": "1024吃瓜",
+      "manifest": "https://cdn.jsdelivr.net/gh/9889680-pixel/iduanju-plugins@main/hamo-hawk/1024cg.idjplugin?v=1.0.1",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.1",
+      "description": ""
+    },
+    {
+      "id": "com.idj.cg.douyinchigua",
+      "name": "抖音吃瓜",
+      "manifest": "https://cdn.jsdelivr.net/gh/9889680-pixel/iduanju-plugins@main/hamo-hawk/douyinchigua.idjplugin?v=1.0.1",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.1",
+      "description": ""
+    },
+    {
+      "id": "com.idj.heiliao",
+      "name": "黑料网",
+      "manifest": "https://cdn.jsdelivr.net/gh/9889680-pixel/iduanju-plugins@main/hamo-hawk/heiliao.idjplugin?v=1.0.10",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.10",
+      "description": ""
+    },
+    {
+      "id": "com.idj.cg.heiliaodi",
+      "name": "黑料帝",
+      "manifest": "https://cdn.jsdelivr.net/gh/9889680-pixel/iduanju-plugins@main/hamo-hawk/heiliaodi.idjplugin?v=1.0.1",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.1",
+      "description": ""
+    },
+    {
+      "id": "com.idj.cg.aiheiliao",
+      "name": "爱黑料",
+      "manifest": "https://cdn.jsdelivr.net/gh/9889680-pixel/iduanju-plugins@main/hamo-hawk/aiheiliao.idjplugin?v=1.0.1",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.1",
+      "description": ""
+    },
+    {
+      "id": "com.idj.cg.jinrikanliao",
+      "name": "今日看料",
+      "manifest": "https://cdn.jsdelivr.net/gh/9889680-pixel/iduanju-plugins@main/hamo-hawk/jinrikanliao.idjplugin?v=1.0.1",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.1",
+      "description": ""
+    },
+    {
+      "id": "com.idj.cg.haijiaojingxuan",
+      "name": "海角精选",
+      "manifest": "https://cdn.jsdelivr.net/gh/9889680-pixel/iduanju-plugins@main/hamo-hawk/haijiaojingxuan.idjplugin?v=1.0.1",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.1",
+      "description": ""
     }
   ]
 }
