@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "id": "com.idj.tvbox.www-jingpinx-com",
+ "name": "(vpn)精品X资源",
+ "version": "1.0.0",
+ "author": {
+  "name": "TVBox 转换",
+  "contact": "https://github.com/xinghe-814/iDuanJu"
+ },
+ "description": "TVBox 采集站转换（MacCMS JSON）· www.jingpinx.com · 29 个分类 · 约 72452 部 · 成人内容",
+ "type": "video",
+ "adult": true,
+ "minAppVersion": "1.6",
+ "entry": "./com.idj.tvbox.www-jingpinx-com-main.js",
+ "permissions": {
+  "http": [
+   "www.jingpinx.com",
+   "*.www.jingpinx.com"
+  ],
+  "media": [
+   "jp98jpg4.bar",
+   "*.jp98jpg4.bar",
+   "jpxjpg13.cyou",
+   "*.jpxjpg13.cyou"
+  ]
+ },
+ "capabilities": [
+  "home",
+  "category",
+  "search",
+  "detail",
+  "play"
+ ],
+ "update": {
+  "url": "https://raw.githubusercontent.com/xinghe-814/chajian-cangku/main/plugins-tvbox/com.idj.tvbox.www-jingpinx-com-manifest.json",
+  "channel": "stable"
+ }
+}

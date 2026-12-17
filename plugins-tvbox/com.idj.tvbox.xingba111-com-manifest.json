@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "id": "com.idj.tvbox.xingba111-com",
+ "name": "(vpn)杏吧资源",
+ "version": "1.0.0",
+ "author": {
+  "name": "TVBox 转换",
+  "contact": "https://github.com/xinghe-814/iDuanJu"
+ },
+ "description": "TVBox 采集站转换（MacCMS JSON）· xingba111.com · 42 个分类 · 约 132483 部 · 成人内容",
+ "type": "video",
+ "adult": true,
+ "minAppVersion": "1.6",
+ "entry": "./com.idj.tvbox.xingba111-com-main.js",
+ "permissions": {
+  "http": [
+   "xingba111.com",
+   "*.xingba111.com"
+  ],
+  "media": [
+   "pp2.xbp261216.top",
+   "*.xbp261216.top"
+  ]
+ },
+ "capabilities": [
+  "home",
+  "category",
+  "search",
+  "detail",
+  "play"
+ ],
+ "update": {
+  "url": "https://raw.githubusercontent.com/xinghe-814/chajian-cangku/main/plugins-tvbox/com.idj.tvbox.xingba111-com-manifest.json",
+  "channel": "stable"
+ }
+}

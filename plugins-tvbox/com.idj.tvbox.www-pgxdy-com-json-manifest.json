@@ -1,0 +1,54 @@
+{
+ "schema": 1,
+ "id": "com.idj.tvbox.www-pgxdy-com-json",
+ "name": "黄AV资源",
+ "version": "1.0.0",
+ "author": {
+  "name": "TVBox 转换",
+  "contact": "https://github.com/xinghe-814/iDuanJu"
+ },
+ "description": "TVBox 采集站转换（MacCMS JSON）· www.pgxdy.com · 约 24802 部 · 成人内容",
+ "type": "video",
+ "adult": true,
+ "minAppVersion": "1.6",
+ "entry": "./com.idj.tvbox.www-pgxdy-com-json-main.js",
+ "permissions": {
+  "http": [
+   "www.pgxdy.com",
+   "*.www.pgxdy.com"
+  ],
+  "media": [
+   "pic16.huangzhanefo.com",
+   "*.huangzhanefo.com",
+   "pic17.huangzhanefo.com",
+   "pic2.huangzhanefo.com",
+   "pic21.huangzhanefo.com",
+   "pic22.huangzhanefo.com",
+   "pic26.huangzhanefo.com",
+   "pic28.huangzhanefo.com",
+   "pic3.huangzhanefo.com",
+   "pic32.huangzhanefo.com",
+   "pic34.huangzhanefo.com",
+   "pic35.huangzhanefo.com",
+   "pic36.huangzhanefo.com",
+   "pic37.huangzhanefo.com",
+   "pic38.huangzhanefo.com",
+   "pic41.huangzhanefo.com",
+   "pic42.huangzhanefo.com",
+   "pic47.huangzhanefo.com",
+   "pic6.huangzhanefo.com",
+   "pic7.huangzhanefo.com"
+  ]
+ },
+ "capabilities": [
+  "home",
+  "category",
+  "search",
+  "detail",
+  "play"
+ ],
+ "update": {
+  "url": "https://raw.githubusercontent.com/xinghe-814/chajian-cangku/main/plugins-tvbox/com.idj.tvbox.www-pgxdy-com-json-manifest.json",
+  "channel": "stable"
+ }
+}

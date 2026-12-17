@@ -1,0 +1,51 @@
+{
+ "schema": 1,
+ "id": "com.idj.tvbox.www-xrbsp-com-json",
+ "name": "水",
+ "version": "1.0.0",
+ "author": {
+  "name": "TVBox 转换",
+  "contact": "https://github.com/xinghe-814/iDuanJu"
+ },
+ "description": "TVBox 采集站转换（MacCMS JSON）· www.xrbsp.com · 约 24642 部 · 成人内容",
+ "type": "video",
+ "adult": true,
+ "minAppVersion": "1.6",
+ "entry": "./com.idj.tvbox.www-xrbsp-com-json-main.js",
+ "permissions": {
+  "http": [
+   "www.xrbsp.com",
+   "*.www.xrbsp.com"
+  ],
+  "media": [
+   "pic.ufshuiyin.com",
+   "*.ufshuiyin.com",
+   "pic10.ufshuiyin.com",
+   "pic14.ufshuiyin.com",
+   "pic15.ufshuiyin.com",
+   "pic16.ufshuiyin.com",
+   "pic17.ufshuiyin.com",
+   "pic20.ufshuiyin.com",
+   "pic24.ufshuiyin.com",
+   "pic3.ufshuiyin.com",
+   "pic32.ufshuiyin.com",
+   "pic37.ufshuiyin.com",
+   "pic38.ufshuiyin.com",
+   "pic42.ufshuiyin.com",
+   "pic59.ufshuiyin.com",
+   "pic60.ufshuiyin.com",
+   "pic7.ufshuiyin.com"
+  ]
+ },
+ "capabilities": [
+  "home",
+  "category",
+  "search",
+  "detail",
+  "play"
+ ],
+ "update": {
+  "url": "https://raw.githubusercontent.com/xinghe-814/chajian-cangku/main/plugins-tvbox/com.idj.tvbox.www-xrbsp-com-json-manifest.json",
+  "channel": "stable"
+ }
+}

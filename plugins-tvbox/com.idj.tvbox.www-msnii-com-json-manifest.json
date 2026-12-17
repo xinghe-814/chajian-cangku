@@ -1,0 +1,50 @@
+{
+ "schema": 1,
+ "id": "com.idj.tvbox.www-msnii-com-json",
+ "name": "美",
+ "version": "1.0.0",
+ "author": {
+  "name": "TVBox 转换",
+  "contact": "https://github.com/xinghe-814/iDuanJu"
+ },
+ "description": "TVBox 采集站转换（MacCMS JSON）· www.msnii.com · 约 25929 部 · 成人内容",
+ "type": "video",
+ "adult": true,
+ "minAppVersion": "1.6",
+ "entry": "./com.idj.tvbox.www-msnii-com-json-main.js",
+ "permissions": {
+  "http": [
+   "www.msnii.com",
+   "*.www.msnii.com"
+  ],
+  "media": [
+   "pic.olshaonv.com",
+   "*.olshaonv.com",
+   "pic10.olshaonv.com",
+   "pic13.olshaonv.com",
+   "pic15.olshaonv.com",
+   "pic16.olshaonv.com",
+   "pic23.olshaonv.com",
+   "pic33.olshaonv.com",
+   "pic40.olshaonv.com",
+   "pic46.olshaonv.com",
+   "pic5.olshaonv.com",
+   "pic52.olshaonv.com",
+   "pic58.olshaonv.com",
+   "pic6.olshaonv.com",
+   "pic60.olshaonv.com",
+   "pic9.olshaonv.com"
+  ]
+ },
+ "capabilities": [
+  "home",
+  "category",
+  "search",
+  "detail",
+  "play"
+ ],
+ "update": {
+  "url": "https://raw.githubusercontent.com/xinghe-814/chajian-cangku/main/plugins-tvbox/com.idj.tvbox.www-msnii-com-json-manifest.json",
+  "channel": "stable"
+ }
+}

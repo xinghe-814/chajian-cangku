@@ -1,0 +1,51 @@
+{
+ "schema": 1,
+ "id": "com.idj.tvbox.www-kxgav-com-json",
+ "name": "白嫖资源",
+ "version": "1.0.0",
+ "author": {
+  "name": "TVBox 转换",
+  "contact": "https://github.com/xinghe-814/iDuanJu"
+ },
+ "description": "TVBox 采集站转换（MacCMS JSON）· www.kxgav.com · 约 24636 部 · 成人内容",
+ "type": "video",
+ "adult": true,
+ "minAppVersion": "1.6",
+ "entry": "./com.idj.tvbox.www-kxgav-com-json-main.js",
+ "permissions": {
+  "http": [
+   "www.kxgav.com",
+   "*.www.kxgav.com"
+  ],
+  "media": [
+   "pic15.piaozhanwam.com",
+   "*.piaozhanwam.com",
+   "pic16.piaozhanwam.com",
+   "pic17.piaozhanwam.com",
+   "pic18.piaozhanwam.com",
+   "pic20.piaozhanwam.com",
+   "pic21.piaozhanwam.com",
+   "pic24.piaozhanwam.com",
+   "pic29.piaozhanwam.com",
+   "pic30.piaozhanwam.com",
+   "pic33.piaozhanwam.com",
+   "pic37.piaozhanwam.com",
+   "pic43.piaozhanwam.com",
+   "pic45.piaozhanwam.com",
+   "pic5.piaozhanwam.com",
+   "pic61.piaozhanwam.com",
+   "pic62.piaozhanwam.com"
+  ]
+ },
+ "capabilities": [
+  "home",
+  "category",
+  "search",
+  "detail",
+  "play"
+ ],
+ "update": {
+  "url": "https://raw.githubusercontent.com/xinghe-814/chajian-cangku/main/plugins-tvbox/com.idj.tvbox.www-kxgav-com-json-manifest.json",
+  "channel": "stable"
+ }
+}
