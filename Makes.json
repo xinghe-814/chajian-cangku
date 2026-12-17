@@ -3452,6 +3452,24 @@
       "adult": true,
       "version": "1.0.1",
       "description": ""
+    },
+    {
+      "id": "com.idj.upload.kw",
+      "name": "酷我音乐（缝合版）",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/upload/com.idj.upload.kw.idjplugin",
+      "type": "music",
+      "adult": false,
+      "version": "1.0.1",
+      "description": ""
+    },
+    {
+      "id": "com.idj.upload.mg",
+      "name": "咪咕音乐（缝合版）",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/upload/com.idj.upload.mg.idjplugin",
+      "type": "music",
+      "adult": false,
+      "version": "1.0.1",
+      "description": ""
     }
   ]
 }
