@@ -5,11 +5,11 @@
     {
       "id": "com.iduanju.hp.av123",
       "name": "123AV",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "type": "video",
       "adult": true,
       "description": "JAV 视频，支持推荐、热门、搜索与 HLS 播放 ｜ 来源：github.com/twobirdsfly/Hentai-Park",
-      "manifest": "https://idjsrc.web.zaka.live/packages/com.iduanju.hp.av123.idjplugin"
+      "manifest": "https://raw.githubusercontent.com/xinghe-814/chajian-cangku/main/plugins-custom/com.iduanju.hp.av123.idjplugin"
     },
     {
       "id": "com.idj.ext.18av",
