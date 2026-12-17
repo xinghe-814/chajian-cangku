@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "id": "com.idj.tvbox.fhapi9-com",
+ "name": "🔞番号",
+ "version": "1.0.0",
+ "author": {
+  "name": "TVBox 转换",
+  "contact": "https://github.com/xinghe-814/iDuanJu"
+ },
+ "description": "TVBox 采集站转换（MacCMS JSON）· fhapi9.com · 32 个分类 · 约 241162 部 · 成人内容",
+ "type": "video",
+ "adult": true,
+ "minAppVersion": "1.6",
+ "entry": "./com.idj.tvbox.fhapi9-com-main.js",
+ "permissions": {
+  "http": [
+   "fhapi9.com",
+   "*.fhapi9.com"
+  ],
+  "media": [
+   "1111.fhp261111.top",
+   "*.fhp261111.top"
+  ]
+ },
+ "capabilities": [
+  "home",
+  "category",
+  "search",
+  "detail",
+  "play"
+ ],
+ "update": {
+  "url": "https://raw.githubusercontent.com/xinghe-814/chajian-cangku/main/plugins-tvbox/com.idj.tvbox.fhapi9-com-manifest.json",
+  "channel": "stable"
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "id": "com.idj.tvbox.cj-yayazy-net",
+ "name": "❤鸭鸭资源",
+ "version": "1.0.0",
+ "author": {
+  "name": "TVBox 转换",
+  "contact": "https://github.com/xinghe-814/iDuanJu"
+ },
+ "description": "TVBox 采集站转换（MacCMS JSON）· cj.yayazy.net · 59 个分类 · 约 125304 部 · 成人内容",
+ "type": "video",
+ "adult": true,
+ "minAppVersion": "1.6",
+ "entry": "./com.idj.tvbox.cj-yayazy-net-main.js",
+ "permissions": {
+  "http": [
+   "cj.yayazy.net",
+   "*.cj.yayazy.net"
+  ],
+  "media": [
+   "pic.yayazy.info",
+   "*.yayazy.info"
+  ]
+ },
+ "capabilities": [
+  "home",
+  "category",
+  "search",
+  "detail",
+  "play"
+ ],
+ "update": {
+  "url": "https://raw.githubusercontent.com/xinghe-814/chajian-cangku/main/plugins-tvbox/com.idj.tvbox.cj-yayazy-net-manifest.json",
+  "channel": "stable"
+ }
+}

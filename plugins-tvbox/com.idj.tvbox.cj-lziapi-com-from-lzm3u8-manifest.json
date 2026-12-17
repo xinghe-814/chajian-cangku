@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "id": "com.idj.tvbox.cj-lziapi-com-from-lzm3u8",
+ "name": "💕骚火┃暴风",
+ "version": "1.0.0",
+ "author": {
+  "name": "TVBox 转换",
+  "contact": "https://github.com/xinghe-814/iDuanJu"
+ },
+ "description": "TVBox 采集站转换（MacCMS JSON）· cj.lziapi.com · 40 个分类 · 约 168661 部 · 成人内容",
+ "type": "video",
+ "adult": true,
+ "minAppVersion": "1.6",
+ "entry": "./com.idj.tvbox.cj-lziapi-com-from-lzm3u8-main.js",
+ "permissions": {
+  "http": [
+   "cj.lziapi.com",
+   "*.cj.lziapi.com"
+  ],
+  "media": [
+   "p.lzp261211.com",
+   "*.lzp261211.com"
+  ]
+ },
+ "capabilities": [
+  "home",
+  "category",
+  "search",
+  "detail",
+  "play"
+ ],
+ "update": {
+  "url": "https://raw.githubusercontent.com/xinghe-814/chajian-cangku/main/plugins-tvbox/com.idj.tvbox.cj-lziapi-com-from-lzm3u8-manifest.json",
+  "channel": "stable"
+ }
+}

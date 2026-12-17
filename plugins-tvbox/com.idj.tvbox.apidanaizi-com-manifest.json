@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "id": "com.idj.tvbox.apidanaizi-com",
+ "name": "大奶子资源",
+ "version": "1.0.0",
+ "author": {
+  "name": "TVBox 转换",
+  "contact": "https://github.com/xinghe-814/iDuanJu"
+ },
+ "description": "TVBox 采集站转换（MacCMS JSON）· apidanaizi.com · 38 个分类 · 约 149256 部 · 成人内容",
+ "type": "video",
+ "adult": true,
+ "minAppVersion": "1.6",
+ "entry": "./com.idj.tvbox.apidanaizi-com-main.js",
+ "permissions": {
+  "http": [
+   "apidanaizi.com",
+   "*.apidanaizi.com"
+  ],
+  "media": [
+   "imgdanaizi14-sss.com",
+   "*.imgdanaizi14-sss.com"
+  ]
+ },
+ "capabilities": [
+  "home",
+  "category",
+  "search",
+  "detail",
+  "play"
+ ],
+ "update": {
+  "url": "https://raw.githubusercontent.com/xinghe-814/chajian-cangku/main/plugins-tvbox/com.idj.tvbox.apidanaizi-com-manifest.json",
+  "channel": "stable"
+ }
+}

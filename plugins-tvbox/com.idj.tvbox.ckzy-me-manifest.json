@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "id": "com.idj.tvbox.ckzy-me",
+ "name": "CK资源",
+ "version": "1.0.0",
+ "author": {
+  "name": "TVBox 转换",
+  "contact": "https://github.com/xinghe-814/iDuanJu"
+ },
+ "description": "TVBox 采集站转换（MacCMS JSON）· ckzy.me · 2 个分类 · 约 7791 部 · 成人内容",
+ "type": "video",
+ "adult": true,
+ "minAppVersion": "1.6",
+ "entry": "./com.idj.tvbox.ckzy-me-main.js",
+ "permissions": {
+  "http": [
+   "ckzy.me",
+   "*.ckzy.me"
+  ],
+  "media": [
+   "ckzyjpg.vip",
+   "*.ckzyjpg.vip"
+  ]
+ },
+ "capabilities": [
+  "home",
+  "category",
+  "search",
+  "detail",
+  "play"
+ ],
+ "update": {
+  "url": "https://raw.githubusercontent.com/xinghe-814/chajian-cangku/main/plugins-tvbox/com.idj.tvbox.ckzy-me-manifest.json",
+  "channel": "stable"
+ }
+}

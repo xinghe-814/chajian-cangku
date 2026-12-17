@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "id": "com.idj.tvbox.app-bfzyapi-com",
+ "name": "app.bfzyapi.com",
+ "version": "1.0.0",
+ "author": {
+  "name": "TVBox 转换",
+  "contact": "https://github.com/xinghe-814/iDuanJu"
+ },
+ "description": "TVBox 采集站转换（MacCMS JSON）· app.bfzyapi.com · 48 个分类 · 约 175795 部",
+ "type": "video",
+ "adult": false,
+ "minAppVersion": "1.6",
+ "entry": "./com.idj.tvbox.app-bfzyapi-com-main.js",
+ "permissions": {
+  "http": [
+   "app.bfzyapi.com",
+   "*.app.bfzyapi.com"
+  ],
+  "media": [
+   "p.bfp261211.com",
+   "*.bfp261211.com"
+  ]
+ },
+ "capabilities": [
+  "home",
+  "category",
+  "search",
+  "detail",
+  "play"
+ ],
+ "update": {
+  "url": "https://raw.githubusercontent.com/xinghe-814/chajian-cangku/main/plugins-tvbox/com.idj.tvbox.app-bfzyapi-com-manifest.json",
+  "channel": "stable"
+ }
+}
