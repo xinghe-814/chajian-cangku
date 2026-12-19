@@ -2269,6 +2269,15 @@
       "adult": true,
       "description": "禁果短剧（jinguoduanju.app，2026-12 原生源站）：找剧/原创/精选/单集/短剧/漫剧等栏目，支持搜索、详情和逐集播放，竖版海报按 portrait 显示。播放走匿名设备 token，现取 m3u8 直链。",
       "manifest": "https://raw.githubusercontent.com/xinghe-814/chajian-cangku/main/plugins-custom/com.idj.ext.jinguoduanju.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.dsd",
+      "name": "帝果",
+      "version": "1.1.3",
+      "type": "video",
+      "adult": true,
+      "description": "帝果（dsd.com.se）：独家精选 / 中文字幕 / 最新无码 / 无码破解 / 最新中文 / 最新免费，关键词搜索。VIP 专享片自动解析真实片源（已实测 20/20 可播）。简介首行带频道信息。更多片源与插件更新见 TG 频道〖多多纯净软件分享〗@yydsys。",
+      "manifest": "https://idjsrc.web.zaka.live/packages/com.idj.ext.dsd.idjplugin"
     }
   ]
 }
