@@ -865,24 +865,6 @@
       "manifest": "https://idjsrc.web.zaka.live/packages/com.iduanju.hp.soop.idjplugin"
     },
     {
-      "id": "com.iduanju.hp.soop-recording",
-      "name": "SOOP 录播",
-      "version": "1.0.1",
-      "type": "video",
-      "adult": true,
-      "description": "SOOP 录播（源自 Hentai-Park，含 18+ 内容） ｜ 来源：github.com/twobirdsfly/Hentai-Park",
-      "manifest": "https://idjsrc.web.zaka.live/packages/com.iduanju.hp.soop-recording.idjplugin"
-    },
-    {
-      "id": "com.iduanju.hp.soop-shortvideo",
-      "name": "SOOP 短视频",
-      "version": "1.0.1",
-      "type": "shortdrama",
-      "adult": true,
-      "description": "SOOP 短视频（源自 Hentai-Park，含 18+ 内容） ｜ 来源：github.com/twobirdsfly/Hentai-Park",
-      "manifest": "https://idjsrc.web.zaka.live/packages/com.iduanju.hp.soop-shortvideo.idjplugin"
-    },
-    {
       "id": "com.iduanju.hp.spankbang",
       "name": "SpankBang",
       "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/official74/hp-spankbang.idjplugin?v=1.0.1",
@@ -1872,15 +1854,6 @@
       "adult": true,
       "description": "红牛资源（www.hongniuzy2.com）。44 个分类（与原 py 完全一致：接口 class 实时返回 44 类、经原 py 旗标过滤，EXCLUDED_IDS 为空、名称含游戏/棋牌/博彩/彩票/赌的分类剔除，兜底分类同 py 为空），MacCMS 资源接口（JSON 主、XML 备）列表/详情/搜索，列表无封面时经详情补封面（同 py），播放含 hnyun 网页播放页线与 hnm3u8 直链 m3u8 线（play 内预解析主清单）。由内置 py 蜘蛛改写。",
       "manifest": "https://idjsrc.web.zaka.live/packages/com.idj.ext.hongniuzy.idjplugin"
-    },
-    {
-      "id": "com.idj.ext.hongluo",
-      "name": "红裸短剧",
-      "version": "1.0.0",
-      "type": "shortdrama",
-      "adult": true,
-      "description": "红裸短剧（hongluo.co）。分类与原 py 1:1：全部/仙侠玄幻/都市情感/奇幻异能/古装宫廷/悬疑犯罪/大学校园/家庭剧情/职场商战/灵异惊悚共 10 类，目录走 /api/catalog JSON 接口，详情解析剧集页分集，播放页现取 video 直链。由内置 py 蜘蛛改写。",
-      "manifest": "https://idjsrc.web.zaka.live/packages/com.idj.ext.hongluo.idjplugin"
     },
     {
       "id": "com.iduanju.hp.wnacg",
