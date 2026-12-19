@@ -1,6 +1,6 @@
 {
  "name": "Makes",
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "plugins": [
   {
    "id": "com.iduanju.hp.av123",
@@ -2387,15 +2387,6 @@
    "description": "黄火短剧：AI 成人短剧/漫剧/成人视频，列表/分类/搜索/选集，播放走站内 HLS 直链。"
   },
   {
-   "id": "com.idj.ext.hgai",
-   "name": "黄瓜AI短剧",
-   "version": "1.0.0",
-   "type": "shortdrama",
-   "adult": true,
-   "description": "黄瓜AI短剧（hgai8.cc）。入口页解析随机子域名基址（*.cyou 后缀），数据走 /api JSON 接口（响应可为 AES-CBC cipher 包裹，插件内用原 py 同一 key/iv 解密）；分类以接口 module=video 全量为准（实测 40 个，不删减），接口无数据时回退原 py 内置 30 分类；详情剧集照原 py 由 play_url 按 # 切分、单线路「在线播放」；播放照原 py 链：.m3u8 直通、播放页直链正则、player_data huangguo 接口三路，主清单在 play 内预解析。由内置 py 蜘蛛改写。",
-   "manifest": "https://idjsrc.web.zaka.live/packages/com.idj.ext.hgai.idjplugin"
-  },
-  {
    "id": "com.eric.idj.hgaihub",
    "name": "黄瓜AI短剧",
    "manifest": "https://idjsrc.web.zaka.live/packages/com.eric.idj.hgaihub/manifest.json",
@@ -2409,10 +2400,10 @@
   {
    "id": "com.eric.idj.huanggua",
    "name": "黄瓜短剧",
-   "manifest": "https://idjsrc.web.zaka.live/packages/com.eric.idj.huanggua/manifest.json",
+   "manifest": "https://raw.githubusercontent.com/xinghe-814/chajian-cangku/main/plugins-custom/com.eric.idj.huanggua.idjplugin",
    "type": "shortdrama",
    "adult": true,
-   "version": "1.4.13",
+   "version": "1.4.14",
    "description": "黄瓜短剧官方主站固定为 hgdju.com；支持内容线与官网题材标签分类的完整列表及分页，保留真实分类与 TOP5 轮播，竖版海报按 portrait 显示。",
    "category": "shortdrama",
    "author": "iDuanJu 社区移植"
