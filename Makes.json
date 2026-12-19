@@ -68,15 +68,6 @@
       "author": "Eric"
     },
     {
-      "id": "com.idj.bundled.51duanju",
-      "name": "51短剧",
-      "version": "1.0.11",
-      "type": "shortdrama",
-      "adult": true,
-      "description": "51短剧：入口 51dj20.com 跳转线路 aa/ab/ac.dtfjefgfr.cc；详情 /video/{id}/，第2集起 /video/{id}/ep-{n}/。1.0.11（自托管版）：新增备用线路 ab.eebvuvwl.cc（与 aa/ab/ac.dtfjefgfr.cc 同站同库，实测首页/分类/详情/播放均可走新线路；三条原线路不可用时自动切到新线路，播放兜底地址也改走实际可用的线路，不再写死 aa）；包地址与更新地址改为作者仓库 plugins-custom/。",
-      "manifest": "https://raw.githubusercontent.com/xinghe-814/chajian-cangku/main/plugins-custom/com.idj.bundled.51duanju.idjplugin"
-    },
-    {
       "id": "com.idj.bundled.heiliao51",
       "name": "51黑料",
       "manifest": "https://raw.githubusercontent.com/xinghe-814/chajian-cangku/main/plugins-custom/com.idj.bundled.heiliao51.idjplugin",
@@ -111,15 +102,6 @@
       "adult": false,
       "description": "6789影视（www.6789ysw.com）。分类与原 py 1:1 写死 5 个：电视剧(2)、电影(1)、综艺(3)、动漫(4)、短剧(5)。HTML 正则解析列表/详情/搜索，详情按 h3 线路名分组（过滤网盘与合集项，照搬原 py），播放页 player_aaaa 等多路现取 m3u8 直链、主列表预解析到子列表。由内置 py 蜘蛛改写。",
       "manifest": "https://idjsrc.web.zaka.live/packages/com.idj.ext.6789ysw.idjplugin"
-    },
-    {
-      "id": "com.idj.ext.dj69",
-      "name": "69短剧",
-      "version": "1.0.0",
-      "type": "shortdrama",
-      "adult": true,
-      "description": "69短剧（69dj16.vip，兜底 69dj05.vip，入口跳转链动态下发域名）。23 个分类，播放页 player_aaaa 直取 m3u8 播放。由内置 py 蜘蛛改写。",
-      "manifest": "https://idjsrc.web.zaka.live/packages/com.idj.ext.dj69.idjplugin"
     },
     {
       "id": "com.idj.911bl",
@@ -1869,15 +1851,6 @@
       "name": "肉视频",
       "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/official74/hp-rouvideo.idjplugin?v=1.0.1",
       "type": "video",
-      "adult": true,
-      "version": "1.0.1",
-      "description": ""
-    },
-    {
-      "id": "com.iduanju.hp.rouvideo-drama",
-      "name": "肉视频短剧",
-      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/official74/hp-rouvideo-drama.idjplugin?v=1.0.1",
-      "type": "shortdrama",
       "adult": true,
       "version": "1.0.1",
       "description": ""
