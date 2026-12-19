@@ -1,6 +1,6 @@
 {
   "name": "Makes",
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "plugins": [
     {
       "id": "com.iduanju.hp.av123",
@@ -2276,6 +2276,33 @@
       "adult": true,
       "description": "黄果短剧全接口 + 20 条线路自动择优。",
       "manifest": "https://raw.githubusercontent.com/xinghe-814/chajian-cangku/main/plugins-custom/com.hghubx.huangguo.official.idjplugin"
+    },
+    {
+      "id": "com.hghubx.sexbjcam",
+      "name": "韩女团舞",
+      "version": "1.0.1",
+      "type": "video",
+      "adult": true,
+      "description": "接入 sexbjcam 首页与热门、关键词搜索、KOREAN BJ / CHINESE GIRL 分类及排序、标签和演员筛选、HLS 播放；站点有人机验证，需在 App 内过检使用。",
+      "manifest": "https://raw.githubusercontent.com/xinghe-814/chajian-cangku/main/plugins-custom/com.hghubx.sexbjcam.idjplugin"
+    },
+    {
+      "id": "com.curated.ntrworld",
+      "name": "NTR 绿帽 · 全球剧情片库（18+）",
+      "version": "1.0.1",
+      "type": "video",
+      "adult": true,
+      "description": "亚洲优先，汇集 xHamster、XNXX 和 Bellesa 共 256 条成人剧情。原站直接标注 NTR 或 Cuckold 的有 192 条，关联剧情单独分组。支持地区、演员、频道和原站编号组合搜索。实测 1080p，片单随版本更新。",
+      "manifest": "https://raw.githubusercontent.com/xinghe-814/chajian-cangku/main/plugins-custom/com.curated.ntrworld.idjplugin"
+    },
+    {
+      "id": "com.zaka.huangguo",
+      "name": "黄果短剧（直连版）",
+      "version": "1.2.9",
+      "type": "shortdrama",
+      "adult": true,
+      "description": "v1.2.9：统一多线路故障转移，修复账号与互动请求稳定性，优化 ECDH 会话序号与冷启动选线速度，补齐收藏列表、热搜、标签与专题。",
+      "manifest": "https://raw.githubusercontent.com/xinghe-814/chajian-cangku/main/plugins-custom/com.zaka.huangguo.idjplugin"
     }
   ]
 }
