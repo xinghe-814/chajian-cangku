@@ -1853,17 +1853,6 @@
       "manifest": "https://idjsrc.web.zaka.live/packages/com.idj.ext.huangguomanju.idjplugin"
     },
     {
-      "id": "com.eric.idj.huangguo",
-      "name": "黄果短剧",
-      "manifest": "https://raw.githubusercontent.com/xinghe-814/chajian-cangku/main/plugins-custom/com.eric.idj.huangguo.idjplugin",
-      "type": "shortdrama",
-      "adult": true,
-      "version": "1.1.12",
-      "description": "上游黄果短剧移植，包含 AI 站、视频站、App 源三路子源；视频站搜索改为并行请求并放宽超时，避免慢搜索拖累 AI/App 源结果；保留 AI 封面与 HLS CDN 适配。",
-      "category": "shortdrama",
-      "author": "Eric"
-    },
-    {
       "id": "com.idj.ext.hgdjv",
       "name": "黄果短剧视频",
       "version": "1.0.0",
@@ -2278,6 +2267,15 @@
       "adult": true,
       "description": "帝果（dsd.com.se）：独家精选 / 中文字幕 / 最新无码 / 无码破解 / 最新中文 / 最新免费，关键词搜索。VIP 专享片自动解析真实片源（已实测 20/20 可播）。简介首行带频道信息。更多片源与插件更新见 TG 频道〖多多纯净软件分享〗@yydsys。",
       "manifest": "https://idjsrc.web.zaka.live/packages/com.idj.ext.dsd.idjplugin"
+    },
+    {
+      "id": "com.hghubx.huangguo.official",
+      "name": "黄果短剧",
+      "version": "1.2.1",
+      "type": "shortdrama",
+      "adult": true,
+      "description": "黄果短剧全接口 + 20 条线路自动择优。",
+      "manifest": "https://raw.githubusercontent.com/xinghe-814/chajian-cangku/main/plugins-custom/com.hghubx.huangguo.official.idjplugin"
     }
   ]
 }
