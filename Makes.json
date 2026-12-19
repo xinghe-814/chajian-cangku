@@ -203,24 +203,6 @@
       "manifest": "https://idjsrc.web.zaka.live/packages/com.idj.ext.aisxpc.idjplugin"
     },
     {
-      "id": "com.idj.ext.aiwu",
-      "name": "AI污短剧",
-      "version": "1.0.0",
-      "type": "shortdrama",
-      "adult": true,
-      "description": "AI污短剧（aiwu.ai-wu.cc）。4 个分类与原蜘蛛 1:1 对应，播放走站内 huangguo.php 接口现取 m3u8 直链。由内置 py 蜘蛛改写。",
-      "manifest": "https://idjsrc.web.zaka.live/packages/com.idj.ext.aiwu.idjplugin"
-    },
-    {
-      "id": "com.idj.ext.aiduanju",
-      "name": "AI短剧网",
-      "version": "1.0.1",
-      "type": "shortdrama",
-      "adult": true,
-      "description": "AI短剧网（ai.aiduanjuwang8.cc，备 wap.aiduanjuwang6.cc）。6 个分类，HTML 页解析卡片与详情，播放页 player_aaaa 现取 m3u8 直链播放。由内置 py 蜘蛛改写。",
-      "manifest": "https://idjsrc.web.zaka.live/packages/com.idj.ext.aiduanju.idjplugin"
-    },
-    {
       "id": "com.idj.ext.avtoday",
       "name": "AV Today",
       "version": "1.0.0",
@@ -1385,15 +1367,6 @@
       "adult": true,
       "description": "天天A片（CF 盾站，按原内置蜘蛛的绕行链直连上游 vjav.tube 的 KVS JSON 接口）。8 个分类与原蜘蛛硬编码导航 1:1（最新更新/最热门 + Asian/Japanese/HD/Big Tits/Cuckold/Toys），列表走 /api/json/videos2 接口，详情走 /api/json/video 接口，播放走 /api/videofile.php 取混淆地址（西里尔同形字 base64）解码后跟随 /get_file/ 跳转到 ahcdn 签名 mp4 直链。由内置 jar 蜘蛛 ZakaDaydayAmns 改写。",
       "manifest": "https://idjsrc.web.zaka.live/packages/com.idj.ext.dayday.idjplugin"
-    },
-    {
-      "id": "com.idj.ext.aosikazy",
-      "name": "奥斯卡资源",
-      "version": "1.0.0",
-      "type": "video",
-      "adult": true,
-      "description": "奥斯卡资源（aosikazy1.com）。MacCMS 资源接口站：分类由接口动态下发（原 py 过滤：剔除 type_id=40 及名称含游戏/棋牌/博彩/彩票/赌的分类），列表走 detail 批量补封面，播放为 detail 直出的 m3u8 直链。由内置 py 蜘蛛改写。",
-      "manifest": "https://idjsrc.web.zaka.live/packages/com.idj.ext.aosikazy.idjplugin"
     },
     {
       "id": "com.idj.ext.nvku",
