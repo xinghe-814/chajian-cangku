@@ -1,0 +1,50 @@
+{
+ "manifest": {
+  "schema": 1,
+  "id": "com.zjuhe.comic.lisiku",
+  "name": "丽丝库",
+  "version": "1.0.3",
+  "author": {
+   "name": "大佬666"
+  },
+  "description": "",
+  "type": "comic",
+  "adult": true,
+  "language": [
+   "zh"
+  ],
+  "minAppVersion": "1.5",
+  "entry": "main.js",
+  "permissions": {
+   "http": [
+    "www.lisikucc.com",
+    "lisikucc.com"
+   ],
+   "media": [
+    "www.lisikucc.com",
+    "lisikucc.com",
+    "picabstract-preview-ftn.weiyun.com"
+   ],
+   "storage": false,
+   "login": false
+  },
+  "capabilities": [
+   "home",
+   "category",
+   "detail",
+   "pages"
+  ],
+  "update": {
+   "url": "https://raw.githubusercontent.com/xinghe-814/chajian-cangku/main/plugins-custom/com.zjuhe.comic.lisiku.idjplugin",
+   "channel": "stable"
+  },
+  "integrity": {
+   "files": {
+    "main.js": "sha256-8hCEAZfVHyALoF/tLvnFX+i7TMWKxmn/hUsL16VifbM="
+   }
+  }
+ },
+ "files": {
+  "main.js": "/**\n * 丽丝库（idj1 · type: \"comic\"）\n * 站点：www.lisikucc.com（Discuz，无圣光套图）\n * 列表：首页 a[href=\"thread-<id>-1-1.html\"] + img[src=\"cover.php?name=xxx.jpg\"]\n * 详情：thread 页，套图 img[src=\"picquery.php?table=...&name=...\"]\n */\n\nconst BASE = 'https://www.lisikucc.com';\nconst UA = 'Mozilla/5.0 (iPhone; CPU iPhone OS 16_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/16.6 Mobile/15E148 Safari/604.1';\nconst HEADERS = { 'User-Agent': UA, 'Referer': BASE + '/' };\n// 图片头：不要带 Referer。站方 cover.php / picquery.php 都 302 到\n// picabstract-preview-ftn.weiyun.com，该图床遇 Referer: www.lisikucc.com\n// 直接回 404（实测：带站方 Referer 404、无 Referer 200 image/jpeg）；\n// HTML 页请求仍用 HEADERS（带 Referer 正常）。\nconst IMG_HEADERS = { 'User-Agent': UA };\n\nfunction abs(u) {\n  if (!u) return '';\n  if (/^https?:\\/\\//i.test(u)) return u;\n  if (u.indexOf('//') === 0) return 'https:' + u;\n  return BASE + (u.charAt(0) === '/' ? u : '/' + u);\n}\n\nfunction clean(s) {\n  return String(s || '')\n    .replace(/<[^>]+>/g, '')\n    .replace(/&nbsp;/g, ' ')\n    .replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '\"')\n    .replace(/\\s+/g, ' ')\n    .trim();\n}\n\nasync function get(url) {\n  const res = await host.http.request({ url, method: 'GET', headers: HEADERS, timeout: 25000 });\n  if (res.status !== 200 || !res.body) throw host.error('E_HTTP', '站点返回 HTTP ' + res.status);\n  return res.body;\n}\n\nfunction parseList(html) {\n  const doc = host.html.parse(html);\n  const out = [];\n  const seen = {};\n  const as = doc.select('a[href*=\"thread-\"]');\n  for (let i = 0; i < as.length; i++) {\n    const href = as[i].attr('href') || '';\n    const m = /thread-(\\d+)-\\d+-\\d+\\.html/.exec(href);\n    if (!m || seen[m[1]]) continue;\n    let title = clean(as[i].attr('title'));\n    let img = null;\n    const inner = as[i].selectFirst('img');\n    if (inner) img = inner;\n    if (!title && img) title = clean(img.attr('alt') || img.attr('title'));\n    if (!title) {\n      title = clean(as[i].text());\n      if (!title) continue; // 纯图片链接，标题在图片上\n    }\n    if (!img) {\n      // 标题链接与图片是不同的 a，尝试在父节点找图\n      const p = as[i].parent;\n      if (p) img = p.selectFirst('img');\n    }\n    seen[m[1]] = 1;\n    const cover = img ? abs(img.attr('src') || '') : '';\n    // 公告/帮助/置顶帖没有封面，跳过\n    if (!cover) continue;\n    if (/^(防和谐|帮助|公告|版规|置顶)/.test(title)) continue;\n    out.push({ id: m[1], title, cover });\n  }\n  return out;\n}\n\nexport default {\n  async home() {\n    let items = [];\n    try { items = parseList(await get(BASE + '/')); } catch (e) { items = []; }\n    return { categories: [{ id: 'new', name: '最新套图' }], items };\n  },\n\n  async category({ id, page }) {\n    const p = Math.max(1, parseInt(page || 1, 10) || 1);\n    const url = p > 1 ? BASE + '/?page=' + p : BASE + '/';\n    const list = parseList(await get(url));\n    return { items: list, page: p, hasMore: p < 50 && list.length > 0 };\n  },\n\n  async detail({ id }) {\n    const tid = String(id || '').replace(/[^0-9]/g, '');\n    if (!tid) throw host.error('E_ARGS', '缺少帖子 id');\n    const html = await get(BASE + '/thread-' + tid + '-1-1.html');\n    const doc = host.html.parse(html);\n    let title = '';\n    const h1 = doc.selectFirst('h1') || doc.selectFirst('.ts');\n    if (h1) title = clean(h1.text());\n    if (!title) {\n      const t = doc.selectFirst('title');\n      title = clean(t ? t.text() : '').split('_')[0].trim();\n    }\n    // 套图正文：picquery.php 大图\n    const pages = [];\n    const imgs = doc.select('img');\n    const seen = {};\n    for (let i = 0; i < imgs.length; i++) {\n      const raw = imgs[i].attr('src') || imgs[i].attr('data-original') || '';\n      if (!/picquery\\.php/i.test(raw)) continue;\n      const u = abs(raw);\n      if (seen[u]) continue;\n      seen[u] = 1;\n      pages.push({ id: u, name: '第 ' + (pages.length + 1) + ' 张' });\n    }\n    if (!pages.length) throw host.error('E_PARSE', '该帖没有可读图片');\n    let cover = pages.length ? pages[0].id : '';\n    return {\n      id: tid,\n      title: title || ('套图 ' + tid),\n      cover,\n      desc: '共 ' + pages.length + ' 张',\n      chapters: pages.map((x, idx) => ({ id: x.id, name: '第 ' + (idx + 1) + ' 张' })),\n      _pages: pages,\n    };\n  },\n\n  async pages({ chapterId }) {\n    const u = String(chapterId || '');\n    if (!u) throw host.error('E_ARGS', '缺少图片地址');\n    return { images: [{ url: abs(u), headers: IMG_HEADERS }] };\n  },\n};\n"
+ }
+}
