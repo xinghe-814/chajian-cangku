@@ -1858,11 +1858,11 @@
     {
       "id": "com.idj.ext.honglouzy",
       "name": "红楼资源",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "type": "video",
       "adult": true,
       "description": "红楼资源（hlzyapi.vip）。MacCMS 资源接口（JSON 主、XML 备）列表/详情/搜索，分类由接口 class 实时给出（57 个，经原 py 旗标过滤：游戏/棋牌/博彩/彩票/赌，兜底 42 个同原 py），列表无封面时经详情补封面（同原 py），播放为详情直给的 m3u8 直链。由内置 py 蜘蛛改写。",
-      "manifest": "https://idjsrc.web.zaka.live/packages/com.idj.ext.honglouzy.idjplugin"
+      "manifest": "https://raw.githubusercontent.com/xinghe-814/chajian-cangku/main/plugins-custom/com.idj.ext.honglouzy.idjplugin"
     },
     {
       "id": "com.idj.ext.hongniuzy",
