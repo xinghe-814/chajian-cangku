@@ -1108,15 +1108,6 @@
       "description": "ZRF聚合（wme.pp.ua）：虎牙、哔哩哔哩、抖音、快手、网易CC、SOOP、YY、斗鱼八平台直播聚合，免登录直连"
     },
     {
-      "id": "com.idj.ext.qmdj",
-      "name": "七猫短剧",
-      "version": "1.0.0",
-      "type": "shortdrama",
-      "adult": true,
-      "description": "七猫短剧（JSON 接口站，公开接口无需登录）。12 个分类与原内置蜘蛛导航 1:1（热门榜/最新上线/全部短剧/魔改愿望榜 + /categories 动态线路 8 条），列表走 /browse 分页、详情走 /dramas。VIP 处置：原蜘蛛靠媒体 key 拼造付费集地址绕过金币/VIP 付费墙，本插件不复刻拼造——只提供接口本身下发 seoContentUrl 的免费集，付费集不给址、列表与详情如实标注免费集数。由内置 jar 蜘蛛 ZakaQmdjAmns 改写。",
-      "manifest": "https://idjsrc.web.zaka.live/packages/com.idj.ext.qmdj.idjplugin"
-    },
-    {
       "id": "com.idj.ext.chinax",
       "name": "中国X站",
       "version": "1.0.0",
@@ -1748,15 +1739,6 @@
       "manifest": "https://idjsrc.web.zaka.live/packages/com.idj.ext.kankux.idjplugin"
     },
     {
-      "id": "com.idj.ext.duanjuone",
-      "manifest": "https://raw.githubusercontent.com/xinghe-814/chajian-cangku/main/plugins-custom/com.idj.ext.duanjuone.idjplugin",
-      "name": "短剧one",
-      "version": "1.0.17",
-      "description": "\n\n短剧one（duanju.one）：AI 短剧资源站，302 部作品，含小编推荐 / NTR / SM调教 / 凌辱 / 仙侠 / 古装 / 家庭 / 幻想 / 校园 / 职场等标签分类，支持搜索与分页。\n\n播放说明：站内分「免费」和「VIP/积分」两类。免费集走站方 /player/public-media 接口，直接拿到 cdn.duanju.one 的 mp4 直链（带时效签名 + Referer 校验，插件已处理）。\n\nVIP/积分集：站方不给未登录用户下发播放地址，点了会明确提示「需要 VIP 或积分购买」，不会白屏。详情页集数上标了（需VIP）。\n\nv1.0.1：修 play() 集号解析（v1.0.0 只读 a.id，真机上每一集都报 E_PARAM“这一集地址无效”）；7 个标签 slug 按站方实测改对（古装 Historical、女同 lesbian、家庭 Home、暗黑 dark-content、校园 school、职场 Workplace、露出 exposure-exhibitionism）。",
-      "type": "shortdrama",
-      "adult": true
-    },
-    {
       "id": "com.idj.ext.duanjuhe",
       "name": "短剧合集",
       "version": "1.0.3",
@@ -1818,15 +1800,6 @@
       "adult": true,
       "version": "1.0.18",
       "description": "糖心Vlog：成人影片库（1749 部、91 位博主）；列表/分类/搜索走站内搜索索引 /search-index.json（最新在前，标签过滤、客户端分页 24 条/页）；新增「博主」分类（按片数排 91 位博主卡，点进看该博主全部视频）；详情 /videos/{16位hex}/，播放取 <video data-src> 的 t.5gcdn.xyz m3u8（AES-128 HLS，带视频页 Referer；封面 hash 与 m3u8 hash 相同可回落拼出）。"
-    },
-    {
-      "id": "com.idj.bundled.nuomi",
-      "name": "糯米短剧",
-      "manifest": "https://raw.githubusercontent.com/xinghe-814/chajian-cangku/main/plugins-custom/com.idj.bundled.nuomi.idjplugin",
-      "type": "shortdrama",
-      "adult": true,
-      "version": "1.0.17",
-      "description": "糯米短剧：热播/新剧/VIP/标签分类，关键词搜索与翻页；详情按集选集，播放走直链 m3u8（国内/国外双线路）。"
     },
     {
       "id": "com.iduanju.hongguo",
