@@ -1067,20 +1067,6 @@
       "version": "1.0.0"
     },
     {
-      "id": "com.idj.bundled.yyduanju",
-      "name": "YY短剧",
-      "manifest": "https://raw.githubusercontent.com/xinghe-814/chajian-cangku/main/plugins-custom/com.idj.bundled.yyduanju.idjplugin",
-      "type": "shortdrama",
-      "adult": true,
-      "version": "1.0.16",
-      "description": "YY短剧（dymj1.tv）：AI 成人短剧，2634 部；全部/热播榜/推荐榜/潜力榜/5 个专题，详情分集标 VIP，播放直链 HLS；封面走明文镜像。",
-      "integrity": {
-        "files": {
-          "yyduanju.js": "sha256-beOx04k8veiyYF1H58gV4rOIdGxDfL0xltN1LoX2pIs="
-        }
-      }
-    },
-    {
       "id": "com.idj.bundled.zrfme",
       "name": "ZRF聚合",
       "version": "1.0.21",
@@ -1151,15 +1137,6 @@
       "adult": true,
       "description": "亚洲素人（PPP.Porn）：精选亚洲素人成人影片；详情 /v/{6位码}/，播放页内嵌 var stream 直链（*.ppp.porn 或 *.cdnlab.live 的 m3u8，带到期时间戳）。",
       "manifest": "https://idjsrc.web.zaka.live/packages/com.idj.bundled.ppp.idjplugin"
-    },
-    {
-      "id": "com.idj.ext.xianxia",
-      "name": "仙侠AI短剧",
-      "version": "1.0.0",
-      "type": "shortdrama",
-      "adult": true,
-      "description": "仙侠AI短剧（home.xxaidj.cc）。18 个分类（与原 py 完全一致），MacCMS 网页解析卡片与详情，player_aaaa 直链 m3u8 播放。由内置 py 蜘蛛改写。",
-      "manifest": "https://idjsrc.web.zaka.live/packages/com.idj.ext.xianxia.idjplugin"
     },
     {
       "id": "com.idj.ext.yiren",
@@ -1574,15 +1551,6 @@
       "adult": true,
       "description": "海角社区┃App版 (App/PWA 加密网关接口站)。协议由内置 jar 蜘蛛 ZakaHjAppAmns + ZakaSec 解码 1:1 还原: 网关 POST {api}/enc/{md5}, x-ph 头携带 AES-192-CBC 加密路由, body/响应同套密钥, 访客自动开号拿 JWT。分类 = 蜘蛛写死 5 个 (免费视频帖/视频帖/最新帖子/热门帖子/仅预览·视频频道) + 接口动态版块 (实测 3 个: 海角社区/有偿服务/图文福利); 列表/搜索走 /post/list, 帖子详情取 videoList 直链, 视频频道走 /video/recommendation + /video/detail/v2 的 previewVideoLink。付费帖只下发预览流, 不绕墙。纯图文帖无视频地址, 只在简介列图集。封面图床字节被站方固定异或扰码, 与原蜘蛛一样直出原址 (宿主无图片解扰能力)。由内置 jar 蜘蛛 ZakaHjAppAmns 改写。",
       "manifest": "https://idjsrc.web.zaka.live/packages/com.idj.ext.hjapp.idjplugin"
-    },
-    {
-      "id": "com.idj.bundled.shenye",
-      "name": "深夜短剧",
-      "version": "1.0.10",
-      "type": "shortdrama",
-      "adult": true,
-      "description": "深夜短剧：详情 /detail/{id}/，集数 /play/{id}-1-{集数}/。",
-      "manifest": "https://idjsrc.web.zaka.live/packages/com.idj.bundled.shenye.idjplugin"
     },
     {
       "id": "com.idj.msxhm",
@@ -2076,15 +2044,6 @@
       "author": "Eric"
     },
     {
-      "id": "com.idj.ext.hgtvim",
-      "name": "黄果短剧HGTV",
-      "version": "1.0.0",
-      "type": "shortdrama",
-      "adult": true,
-      "description": "黄果短剧HGTV（hgtv.im）。14 个固定分类与原 py 完全一致（首页/经典魔改/家庭伦理/都市爱情/特殊趣味/校园记忆/古装玄幻/现代惊悚/域外传奇/经典动漫/AI演示/特殊口味/异能穿越/二次元区，不删减），服务端渲染 HTML 列表/详情/搜索；详情照原 py 取 JSON-LD 字段与 /watch/ 选集、单线路「在线播放」；播放照原 py 链：/watch 页 data-src（默认 /play/{sid}_{ep}.html）取播放地址，播放端点回内联主清单时在 play 内预解析到子清单。播放端点须带会话 cookie（原 py 靠 cookie 罐），插件侧由宿主按插件隔离的自动 cookie 罐承接。由内置 py 蜘蛛改写。",
-      "manifest": "https://idjsrc.web.zaka.live/packages/com.idj.ext.hgtvim.idjplugin"
-    },
-    {
       "id": "com.idj.ext.hgdjv",
       "name": "黄果短剧视频",
       "version": "1.0.0",
@@ -2115,17 +2074,6 @@
       "adult": true,
       "version": "1.0.20",
       "description": "黄火短剧：AI 成人短剧/漫剧/成人视频，列表/分类/搜索/选集，播放走站内 HLS 直链。"
-    },
-    {
-      "id": "com.eric.idj.hgaihub",
-      "name": "黄瓜AI短剧",
-      "manifest": "https://idjsrc.web.zaka.live/packages/com.eric.idj.hgaihub/manifest.json",
-      "type": "shortdrama",
-      "adult": true,
-      "version": "1.3.21",
-      "description": "黄瓜短剧 AI 站（hgaihub.com）：首页 TOP5 精选轮播及原生货架抽屉分类，分为精选、短剧、题材三组，各分类独立展示横向货架；支持搜索、详情和逐集播放，竖版海报按 portrait 显示。",
-      "category": "shortdrama",
-      "author": "iDuanJu 社区移植"
     },
     {
       "id": "com.eric.idj.huanggua",
@@ -2227,15 +2175,6 @@
       "adult": true,
       "description": "🔞🆕69VJ┃xvideos片库（69vj.com，WordPress REST 接口站）。分类与内置 jar 蜘蛛 1:1：写死 2 个（🆕最新上架/🔥熱門播放）+接口动态分类全表（素人性愛/成人直播/特殊性愛等 14 个）；列表/搜索/详情走 /wp-json/wp/v2 接口，详情页取 xvideos embedframe 嵌入地址，play 直连嵌入页取 m3u8（失败走原蜘蛛同款 tv506 边缘代理+es 镜像兜底），直连验活的 m3u8 原样返回、其余走边缘代理。由内置 jar 蜘蛛 Zaka69vjAmns 改写。",
       "manifest": "https://idjsrc.web.zaka.live/packages/com.idj.ext.69vj.idjplugin"
-    },
-    {
-      "id": "com.idj.ext.crdj",
-      "name": "🔞🆕91成人短剧┃AI合成",
-      "version": "1.0.0",
-      "type": "shortdrama",
-      "adult": true,
-      "description": "🔞🆕91成人短剧┃AI合成（原 jar 蜘蛛 ZakaCrdj 登记站）。蜘蛛主机 91crdj.com 现 301 跳转到 91crdjai.com，插件直连现行主机。分类与原蜘蛛 CLASSES 及站导航 1:1 共 7 个：成人短剧/漫剧/真人剧/视频/漫画/小说/排行榜，服务端渲染 HTML，卡片按 ZakaCard 口径解析；详情集数走第一集页内嵌 JSON（playBase+eps），播放照蜘蛛链：内联 current.src → playbackEndpoint 接口现取（GET/POST 两路）→ 主清单预解析，HLS 标准 AES-128 非 DRM。漫画/小说原蜘蛛走本地代理阅读页，插件无本地代理，详情照原口径列全章节、play 如实报错为阅读内容；蜘蛛的 20 个标签筛选在 idj 契约里没有通道，未落地为分类。封面图床 pic.qnlycc.cn 字节为 AES-CBC 加密（原蜘蛛靠本地代理解密），插件宿主无二进制取图能力，封面直出原地址、个别客户端可能无法显示。由内置 jar 蜘蛛 ZakaCrdjAmns 改写。",
-      "manifest": "https://idjsrc.web.zaka.live/packages/com.idj.ext.crdj.idjplugin"
     },
     {
       "id": "com.idj.ext.go2av",
