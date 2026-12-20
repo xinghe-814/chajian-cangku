@@ -2303,6 +2303,78 @@
       "adult": true,
       "description": "v1.2.9：统一多线路故障转移，修复账号与互动请求稳定性，优化 ECDH 会话序号与冷启动选线速度，补齐收藏列表、热搜、标签与专题。",
       "manifest": "https://raw.githubusercontent.com/xinghe-814/chajian-cangku/main/plugins-custom/com.zaka.huangguo.idjplugin"
+    },
+    {
+      "id": "com.idj.bundled.91duanju",
+      "name": "91短剧",
+      "version": "1.0.30",
+      "type": "video",
+      "adult": true,
+      "description": "",
+      "manifest": "https://raw.githubusercontent.com/gumenglanhu/idj-plugins/main/plugins/91duanju/manifest.json"
+    },
+    {
+      "id": "com.idj.bundled.xiaohuangya",
+      "name": "小黄鸭",
+      "version": "1.0.1",
+      "type": "video",
+      "adult": true,
+      "description": "",
+      "manifest": "https://raw.githubusercontent.com/gumenglanhu/idj-plugins/main/plugins/xiaohuangya/manifest.json"
+    },
+    {
+      "id": "com.idj.bundled.xingseba",
+      "name": "杏色吧",
+      "version": "1.0.0",
+      "type": "video",
+      "adult": true,
+      "description": "",
+      "manifest": "https://raw.githubusercontent.com/gumenglanhu/idj-plugins/main/plugins/xingseba/manifest.json"
+    },
+    {
+      "id": "com.idj.ext.591av",
+      "name": "591AV",
+      "version": "1.0.12",
+      "type": "video",
+      "adult": true,
+      "description": "",
+      "manifest": "https://raw.githubusercontent.com/gumenglanhu/idj-plugins/main/plugins/591av/manifest.json"
+    },
+    {
+      "id": "com.idj.ext.aiduanju",
+      "name": "短剧大全",
+      "version": "1.0.12",
+      "type": "video",
+      "adult": true,
+      "description": "",
+      "manifest": "https://raw.githubusercontent.com/gumenglanhu/idj-plugins/main/plugins/aiduanju/manifest.json"
+    },
+    {
+      "id": "com.idj.ext.heitaodj",
+      "name": "黑桃短剧",
+      "version": "1.0.13",
+      "type": "video",
+      "adult": true,
+      "description": "",
+      "manifest": "https://raw.githubusercontent.com/gumenglanhu/idj-plugins/main/plugins/heitaodj/manifest.json"
+    },
+    {
+      "id": "com.idj.xxxtik",
+      "name": "XXTik",
+      "version": "1.0.1",
+      "type": "video",
+      "adult": true,
+      "description": "",
+      "manifest": "https://raw.githubusercontent.com/gumenglanhu/idj-plugins/main/plugins/xxxtik/manifest.json"
+    },
+    {
+      "id": "com.iduanju.hp.rouvideo-drama",
+      "name": "肉短剧",
+      "version": "1.0.13",
+      "type": "shortdrama",
+      "adult": true,
+      "description": "",
+      "manifest": "https://raw.githubusercontent.com/gumenglanhu/idj-plugins/main/plugins/hp-rouvideo-drama/manifest.json"
     }
   ]
 }
