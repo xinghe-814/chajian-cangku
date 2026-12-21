@@ -1,0 +1,35 @@
+{
+  "manifest": {
+    "adult": false,
+    "author": {
+      "name": "Muse"
+    },
+    "capabilities": [
+      "catalog",
+      "view",
+      "action"
+    ],
+    "description": "输入一个插件订阅地址，查出插件总数和各类型数量。",
+    "entry": "main.js",
+    "id": "com.idj.tool.subcheck",
+    "integrity": "sha256-YDGJnAANaLKgzBYjorE7apk/eeHcxCVA1TjLs2HlyYE=",
+    "minAppVersion": "1.5",
+    "name": "订阅检查",
+    "permissions": {
+      "http": [
+        "raw.githubusercontent.com"
+      ]
+    },
+    "schema": 1,
+    "toolApiVersion": 1,
+    "type": "tool",
+    "update": {
+      "channel": "stable",
+      "url": "https://raw.githubusercontent.com/xinghe-814/chajian-cangku/main/plugins-custom/com.idj.tool.subcheck.idjplugin"
+    },
+    "version": "1.0.0"
+  },
+  "files": {
+    "main.js": "// 订阅检查 1.0.0 · iDuanJu tool 工具插件（原生型）\n// 输入一个插件订阅地址（如 https://raw.githubusercontent.com/xinghe-814/chajian-cangku/main/Makes.json），\n// 查出插件总数和各类型数量。\n//\n// 为什么是原生型：配方型只能按固定规则抽取字段，做不了计数/分组；\n// 计数和分组必须在 JS 里自己算，所以用原生型（view + action）。\n//\n// 联网路线：host.http.request（标准插件 HTTP 接口，返回 {status, url, headers, body}）。\n// manifest 只声明了 raw.githubusercontent.com 这一个域名（manifest 校验要求\n// permissions.http 至少声明一个域名，留空装不上）；\n// 查其他域名的订阅时，App 会弹一次域名授权（PluginStore 的 DomainAuthHost），\n// 点允许后该域名会记到本插件名下，以后不再弹；点拒绝则本次返回“域名未授权”。\n// 不需要 stream.openHttp 之类的工具桥，也不需要 streams/files/downloads 权限。\n\nconst DEFAULT_URL =\n  \"https://raw.githubusercontent.com/xinghe-814/chajian-cangku/main/Makes.json\";\n\nconst TYPE_NAMES = {\n  video: \"视频\",\n  shortdrama: \"短剧\",\n  comic: \"漫画\",\n  novel: \"小说\",\n  music: \"音乐\",\n  live: \"直播\",\n  rss: \"RSS\",\n  tool: \"工具\",\n};\nconst TYPE_ORDER = [\n  \"video\",\n  \"shortdrama\",\n  \"comic\",\n  \"novel\",\n  \"music\",\n  \"live\",\n  \"rss\",\n  \"tool\",\n];\n\nfunction typeName(t) {\n  return TYPE_NAMES[t] || String(t);\n}\n\nfunction pad(n) {\n  return String(n).padStart(2, \"0\");\n}\n\nfunction nowText() {\n  const d = new Date();\n  return (\n    d.getFullYear() +\n    \"-\" +\n    pad(d.getMonth() + 1) +\n    \"-\" +\n    pad(d.getDate()) +\n    \" \" +\n    pad(d.getHours()) +\n    \":\" +\n    pad(d.getMinutes())\n  );\n}\n\nfunction fetchErrorText(e, host) {\n  const code = (e && e.code) || \"\";\n  if (code === \"E_TIMEOUT\") return \"拉取超时：\" + host + \" 25 秒内没有响应\";\n  if (code === \"E_PERMISSION\")\n    return \"域名未授权：\" + host + \"（首次使用需在 App 内点一次允许）\";\n  if (code === \"E_CF_REQUIRED\")\n    return \"该地址触发了 Cloudflare 验证，App 内无法拉取\";\n  if (code === \"E_NETWORK\") return \"网络错误：无法连接到 \" + host;\n  const msg = ((e && e.message) || \"未知错误\").toString().slice(0, 120);\n  return \"拉取失败：\" + msg;\n}\n\nexport default {\n  catalog() {\n    return {\n      categories: [{ id: \"tools\", name: \"工具\" }],\n      tools: [\n        {\n          id: \"subcheck\",\n          name: \"订阅检查\",\n          description: \"输入一个插件订阅地址，查出插件总数和各类型数量。\",\n          category: \"tools\",\n          mode: \"native\",\n          initialPage: \"main\",\n        },\n      ],\n    };\n  },\n\n  view(args) {\n    const { values = {}, result } = args || {};\n    const url =\n      values.url === undefined || values.url === null\n        ? DEFAULT_URL\n        : String(values.url);\n    const body = [\n      {\n        type: \"textField\",\n        id: \"url\",\n        label: \"订阅地址\",\n        placeholder: \"https://…/sub.json\",\n        value: url,\n      },\n      { type: \"button\", id: \"checkBtn\", title: \"检查\", action: \"check\" },\n    ];\n    if (!result) {\n      body.push({\n        type: \"text\",\n        id: \"hint\",\n        text: \"输入订阅地址，点“检查”查看插件总数和各类型数量。默认检查自己的 Makes 订阅。\",\n      });\n    } else if (result.ok) {\n      const children = [\n        {\n          type: \"text\",\n          id: \"rTotal\",\n          text: \"总数：\" + result.total + \" 个插件\",\n        },\n      ];\n      (result.counts || []).forEach(([t, n], i) => {\n        children.push({\n          type: \"text\",\n          id: \"r\" + i,\n          text: typeName(t) + \"：\" + n,\n        });\n      });\n      if (result.updated) {\n        children.push({\n          type: \"text\",\n          id: \"rUpdated\",\n          text: \"更新：\" + result.updated,\n        });\n      }\n      children.push({\n        type: \"text\",\n        id: \"rChecked\",\n        text: \"检查时间：\" + result.checkedAt,\n      });\n      body.push({\n        type: \"card\",\n        id: \"resultCard\",\n        title: \"检查结果\",\n        children,\n      });\n    } else {\n      body.push({\n        type: \"card\",\n        id: \"resultCard\",\n        title: \"检查失败\",\n        children: [\n          { type: \"text\", id: \"rErr\", text: result.error || \"未知错误\" },\n        ],\n      });\n    }\n    return { title: \"订阅检查\", body };\n  },\n\n  async action(args) {\n    const { id, values = {} } = args || {};\n    if (id !== \"check\") return {};\n    const raw = values.url === undefined || values.url === null\n      ? DEFAULT_URL\n      : String(values.url);\n    const url = raw.trim();\n    if (!url) {\n      return { result: { ok: false, error: \"请输入订阅地址\" } };\n    }\n    let u;\n    try {\n      u = new URL(url);\n    } catch (e) {\n      return {\n        result: {\n          ok: false,\n          error: \"订阅地址无效：请输入 http(s) 开头的完整地址\",\n        },\n      };\n    }\n    if (u.protocol !== \"http:\" && u.protocol !== \"https:\") {\n      return {\n        result: { ok: false, error: \"订阅地址无效：只支持 http/https 地址\" },\n      };\n    }\n    let res;\n    try {\n      res = await host.http.request({ url, method: \"GET\", timeout: 25000 });\n    } catch (e) {\n      return { result: { ok: false, error: fetchErrorText(e, u.host) } };\n    }\n    if (!res || res.status !== 200) {\n      return {\n        result: {\n          ok: false,\n          error: \"订阅地址返回 HTTP \" + (res ? res.status : \"?\"),\n        },\n      };\n    }\n    let data;\n    try {\n      data = JSON.parse(res.body);\n    } catch (e) {\n      return {\n        result: {\n          ok: false,\n          error: \"拉取到的内容不是 JSON，请确认地址是订阅文件（.json）\",\n        },\n      };\n    }\n    const list = Array.isArray(data) ? data : data && data.plugins;\n    if (!Array.isArray(list)) {\n      return {\n        result: {\n          ok: false,\n          error: \"这不是插件订阅文件：里面没有 plugins 列表\",\n        },\n      };\n    }\n    const counts = {};\n    for (const p of list) {\n      const t = (p && p.type) || \"未知\";\n      counts[t] = (counts[t] || 0) + 1;\n    }\n    const ordered = Object.keys(counts)\n      .sort((a, b) => {\n        const ia = TYPE_ORDER.indexOf(a);\n        const ib = TYPE_ORDER.indexOf(b);\n        if (ia === -1 && ib === -1) return counts[b] - counts[a];\n        if (ia === -1) return 1;\n        if (ib === -1) return -1;\n        return ia - ib;\n      })\n      .map((t) => [t, counts[t]]);\n    return {\n      result: {\n        ok: true,\n        url,\n        total: list.length,\n        counts: ordered,\n        updated:\n          data && typeof data.updated === \"string\" ? data.updated : \"\",\n        checkedAt: nowText(),\n      },\n    };\n  },\n};\n"
+  }
+}
