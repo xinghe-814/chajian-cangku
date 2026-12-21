@@ -1,0 +1,38 @@
+{
+  "manifest": {
+    "schema": 1,
+    "id": "com.idj.tool.nighttide",
+    "name": "夜澜",
+    "version": "1.0.0",
+    "author": {
+      "name": "Muse"
+    },
+    "description": "夜澜 NIGHTTIDE · 高清成人影院在线播放，片库每日更新。",
+    "type": "tool",
+    "adult": true,
+    "minAppVersion": "1.5",
+    "entry": "main.js",
+    "toolApiVersion": 1,
+    "permissions": {
+      "http": [
+        "nighttide-x4rp.web.zaka.live"
+      ],
+      "media": [
+        "nighttide-x4rp.web.zaka.live"
+      ],
+      "web": true,
+      "webNetwork": true
+    },
+    "update": {
+      "url": "https://raw.githubusercontent.com/xinghe-814/chajian-cangku/main/plugins-custom/com.idj.tool.nighttide.idjplugin",
+      "channel": "stable"
+    },
+    "integrity": "sha256-EawvbdlpfC0SY+CD3IwH15yIOUUsnCWLwotahn/WMqg=",
+    "capabilities": [
+      "catalog"
+    ]
+  },
+  "files": {
+    "main.js": "// 夜澜 1.0.0 · iDuanJu tool 工具插件（Web 型）\n// 把 https://nighttide-x4rp.web.zaka.live/ 包成 App 内工具：\n// 工具市场安装后点开即加载该站页面（站内有年龄确认页，进站后点一下确认即可）。\n// 只实现 catalog：Web 型工具按 ToolManifestSupport 只要求 web 权限 + homepage 为 http(s)。\nexport default {\n  catalog() {\n    return {\n      categories: [{ id: \"video\", name: \"影音\" }],\n      tools: [\n        {\n          id: \"nighttide\",\n          name: \"夜澜\",\n          description: \"夜澜 NIGHTTIDE · 高清成人影院在线播放，片库每日更新。\",\n          category: \"video\",\n          mode: \"web\",\n          homepage: \"https://nighttide-x4rp.web.zaka.live/\",\n          keywords: [\"夜澜\", \"NIGHTTIDE\", \"成人影院\"],\n        },\n      ],\n    };\n  },\n};\n"
+  }
+}
