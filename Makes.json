@@ -1,6 +1,6 @@
 {
   "name": "Makes",
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "plugins": [
     {
       "id": "com.iduanju.hp.av123",
@@ -2375,6 +2375,15 @@
       "adult": true,
       "description": "",
       "manifest": "https://raw.githubusercontent.com/gumenglanhu/idj-plugins/main/plugins/hp-rouvideo-drama/manifest.json"
+    },
+    {
+      "id": "com.idj.tool.nighttide",
+      "name": "夜澜",
+      "version": "1.0.0",
+      "type": "tool",
+      "adult": true,
+      "description": "夜澜 NIGHTTIDE · 高清成人影院在线播放，片库每日更新。",
+      "manifest": "https://raw.githubusercontent.com/xinghe-814/chajian-cangku/main/plugins-custom/com.idj.tool.nighttide.idjplugin"
     }
   ]
 }
