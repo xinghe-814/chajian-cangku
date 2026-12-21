@@ -2375,6 +2375,15 @@
       "adult": true,
       "description": "",
       "manifest": "https://raw.githubusercontent.com/gumenglanhu/idj-plugins/main/plugins/hp-rouvideo-drama/manifest.json"
+    },
+    {
+      "id": "com.idj.tool.subcheck",
+      "name": "订阅检查",
+      "version": "1.0.0",
+      "type": "tool",
+      "adult": false,
+      "description": "输入一个插件订阅地址，查出插件总数和各类型数量。",
+      "manifest": "https://raw.githubusercontent.com/xinghe-814/chajian-cangku/main/plugins-custom/com.idj.tool.subcheck.idjplugin"
     }
   ]
 }
