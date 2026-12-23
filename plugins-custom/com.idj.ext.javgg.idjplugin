@@ -1,0 +1,40 @@
+{
+ "manifest": {
+  "adult": true,
+  "author": {
+   "contact": "https://github.com/xinghe-814/chajian-cangku",
+   "name": "Muse"
+  },
+  "capabilities": [
+   "home",
+   "category",
+   "search",
+   "detail",
+   "play"
+  ],
+  "description": "JavGG 日系免费视频：推荐、分类、搜索与 720P MP4 直连播放 ｜ 来源：javgg.com",
+  "entry": "main.js",
+  "id": "com.idj.ext.javgg",
+  "minAppVersion": "1.6",
+  "name": "JavGG",
+  "permissions": {
+   "http": [
+    "javgg.com"
+   ],
+   "media": [
+    "javgg.com",
+    "*.swiftsrv9.com"
+   ]
+  },
+  "schema": 1,
+  "type": "video",
+  "update": {
+   "url": "https://raw.githubusercontent.com/xinghe-814/chajian-cangku/main/plugins-custom/com.idj.ext.javgg.idjplugin"
+  },
+  "version": "1.0.0",
+  "integrity": "sha256-KK/8WLO8xcpYilQbWn/bFaNSiGyd8aA49tM81HJVYZo="
+ },
+ "files": {
+  "main.js": "/**\n * JavGG (idj1 · type: \"video\")\n *\n * 站点：https://javgg.com —— 日系免费站，无需登录，无 Cloudflare 拦截。\n * 实测 2026-12-23（本机 curl）：\n * - 首页 200，60 条；分类 /categories/<slug>/ 每页 24 条，/2/ 翻页实测与第 1 页 0 重叠；\n * - 搜索 /search/<关键词>/ 第 1 页 24 条，?page=2 返回与第 1 页相同内容（站方忽略翻页参数），故 search 只做第 1 页；\n * - 详情页 kt_player 配置里 video_url 即 720P 直链 MP4（带 v-acctoken），302 跳到 *.swiftsrv9.com CDN；\n *   event_reporting2 那条 256.mp4 是 1px GIF 统计信标，不是视频，不要用；\n * - 720P 流 ffprobe 实测：h264 1280x720，aac，时长 900.2s（与页面 15:00 一致），约 278MB；\n * - 封面用详情页 og:image（preview.jpg），列表封面用 data-original 的 480x270 图。\n *\n * 注意：video_url 的 acctoken 每次随详情页下发，play() 每次重新拉详情页取新鲜 token。\n */\n\nconst BASE = 'https://javgg.com';\nconst UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36';\nconst HEADERS = { 'User-Agent': UA, 'Referer': BASE + '/' };\n\nfunction clean(s) {\n  return String(s || '')\n    .replace(/<[^>]+>/g, '')\n    .replace(/&nbsp;/g, ' ')\n    .replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '\"').replace(/&#39;/g, \"'\")\n    .replace(/\\s+/g, ' ')\n    .trim();\n}\n\nasync function page(path) {\n  const url = path.indexOf('http') === 0 ? path : BASE + path;\n  const res = await host.http.get(url, { timeout: 20000, headers: HEADERS });\n  if (res.status !== 200 || !res.body) throw host.error('E_HTTP', 'JavGG 返回 HTTP ' + res.status);\n  return res.body;\n}\n\n/** 列表卡片：<li class=\"thumbs__item ...\">…<a href=\"/video/256/slug/\" title=\"…\">…<img data-original=\"…480x270/3.jpg\">…<div class=\"thumbs__item-duration\">15:00</div> */\nfunction cards(html) {\n  const out = [];\n  const seen = {};\n  const blockRe = /<li class=\"thumbs__item[\\s\\S]*?<\\/li>/g;\n  let b;\n  while ((b = blockRe.exec(html)) !== null) {\n    const seg = b[0];\n    const href = /href=\"(https:\\/\\/javgg\\.com)?(\\/video\\/(\\d+)\\/[^\\/\"]+\\/)\"/i.exec(seg);\n    if (!href) continue;\n    const vid = href[3];\n    const path = href[2];\n    if (seen[vid]) continue;\n    let title = '';\n    const t1 = /title=\"([^\"]+)\"/i.exec(seg);\n    if (t1) title = clean(t1[1]);\n    if (!title) {\n      const t2 = /class=\"thumb__title\"[^>]*>([\\s\\S]*?)<\\/h2>/i.exec(seg);\n      if (t2) title = clean(t2[1]);\n    }\n    if (!title) continue;\n    let cover = '';\n    const img = /data-original=\"(https:\\/\\/javgg\\.com\\/contents\\/videos_screenshots\\/[^\"]+)\"/i.exec(seg);\n    if (img) cover = img[1];\n    let remarks = '';\n    const d = /thumbs__item-duration\"[^>]*>([^<]+)</i.exec(seg);\n    if (d) remarks = clean(d[1]);\n    seen[vid] = 1;\n    out.push({ id: path, title: title, cover: cover, remarks: remarks });\n  }\n  return out;\n}\n\nfunction categoriesOf(html) {\n  const out = [];\n  const seen = {};\n  const re = /href=\"https:\\/\\/javgg\\.com\\/categories\\/([^\\/\"]+)\\/\"[^>]*>\\s*([^<]+?)\\s*</g;\n  let m;\n  while ((m = re.exec(html)) !== null) {\n    const slug = m[1];\n    const name = clean(m[2]);\n    if (!name || seen[slug]) continue;\n    seen[slug] = 1;\n    out.push({ id: slug, name: name });\n  }\n  return out;\n}\n\nconst FALLBACK_CATEGORIES = [\n  'big-tits', 'amateur', 'anal', 'blowjob', 'bondage', 'bukkake', 'cheating',\n  'cougar', 'creampie', 'cuckold', 'domination', 'gangbang', 'gilf', 'mature',\n  'milf', 'squirting', 'submissive', 'teen-18', 'threesome', 'uncensored',\n].map(function (s) { return { id: s, name: s }; });\n\nfunction detailPath(arg) {\n  let p = String((arg && (arg.episodeId || arg.id)) || '').trim();\n  if (!p) throw host.error('E_PARSE', '缺少视频 id');\n  if (/^https?:\\/\\//i.test(p)) {\n    const u = p.replace(/^https?:\\/\\/[^/]+/i, '');\n    p = u || p;\n  }\n  if (p.charAt(0) !== '/') p = '/video/' + p + '/';\n  return p;\n}\n\nexport default {\n  async home() {\n    const html = await page('/');\n    let categories = categoriesOf(html);\n    if (categories.length < 5) categories = FALLBACK_CATEGORIES;\n    return { categories: categories, items: cards(html) };\n  },\n\n  async category(arg) {\n    const slug = String(arg.id || '').trim();\n    const pageNo = Math.max(1, parseInt(arg.page, 10) || 1);\n    if (!slug) throw host.error('E_PARSE', '缺少分类 id');\n    const path = '/categories/' + encodeURIComponent(slug) + '/' + (pageNo > 1 ? pageNo + '/' : '');\n    const html = await page(path);\n    const items = cards(html);\n    return { items: items, page: pageNo, hasMore: items.length >= 24 };\n  },\n\n  async search(arg) {\n    const keyword = String(arg.keyword || '').trim();\n    const pageNo = Math.max(1, parseInt(arg.page, 10) || 1);\n    if (!keyword) return { items: [], page: pageNo, hasMore: false };\n    // 站方忽略 search 翻页参数（?page=2 与第 1 页内容相同），只返回第 1 页。\n    if (pageNo > 1) return { items: [], page: pageNo, hasMore: false };\n    const html = await page('/search/' + encodeURIComponent(keyword) + '/');\n    const items = cards(html);\n    return { items: items, page: pageNo, hasMore: false };\n  },\n\n  async detail(arg) {\n    const path = detailPath(arg);\n    const html = await page(path);\n    let title = '';\n    const t = /<title>([\\s\\S]*?)<\\/title>/i.exec(html);\n    if (t) title = clean(t[1]).replace(/\\s*\\|\\s*JAVGG\\.com\\s*$/i, '');\n    if (!title) throw host.error('E_NOT_FOUND', '详情页没有标题（可能已下架）');\n    let cover = '';\n    const og = /<meta[^>]+property=\"og:image\"[^>]+content=\"([^\"]+)\"/i.exec(html);\n    if (og) cover = og[1];\n    if (!cover) {\n      const og2 = /<meta[^>]+content=\"([^\"]+)\"[^>]+property=\"og:image\"/i.exec(html);\n      if (og2) cover = og2[1];\n    }\n    const descParts = [];\n    const models = /video_models:\\s*'([^']*)'/i.exec(html);\n    if (models && clean(models[1])) descParts.push('演员：' + clean(models[1]));\n    const tags = /video_tags:\\s*'([^']*)'/i.exec(html);\n    if (tags && clean(tags[1])) descParts.push('标签：' + clean(tags[1]));\n    return {\n      title: title,\n      cover: cover,\n      desc: descParts.join(' | '),\n      lines: [{ name: '720P', episodes: [{ id: path, name: '正片' }] }],\n    };\n  },\n\n  async play(arg) {\n    const path = detailPath(arg);\n    const html = await page(path);\n    const m = /video_url:\\s*'([^']+)'/i.exec(html);\n    if (!m || !m[1]) throw host.error('E_NOT_FOUND', '详情页没有找到播放地址');\n    const url = m[1];\n    if (!/^https:\\/\\/javgg\\.com\\/get_file\\//i.test(url)) {\n      throw host.error('E_PARSE', '播放地址格式变了（不是预期的 get_file 直链）');\n    }\n    return {\n      streams: [{\n        name: '720P',\n        url: url,\n        format: 'mp4',\n        headers: { Referer: BASE + path, 'User-Agent': UA },\n      }],\n    };\n  },\n};\n"
+ }
+}
