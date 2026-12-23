@@ -93,15 +93,6 @@
       "manifest": "https://idjsrc.web.zaka.live/packages/com.idj.ext.sp91.idjplugin"
     },
     {
-      "id": "com.idj.ext.aihi",
-      "name": "AIHI",
-      "version": "1.0.1",
-      "type": "video",
-      "adult": true,
-      "description": "AIHI（aihi.cc）。4 个分类与原蜘蛛 1:1 对应，播放走站内 huangguo.php 接口现取 m3u8 直链（AES-128 加密 HLS）。由内置 py 蜘蛛改写。",
-      "manifest": "https://raw.githubusercontent.com/xinghe-814/chajian-cangku/main/plugins-custom/com.idj.ext.aihi.idjplugin"
-    },
-    {
       "id": "com.idj.ext.aijav",
       "name": "AiJav",
       "version": "1.0.0",
@@ -109,24 +100,6 @@
       "adult": true,
       "description": "AiJav（www.a-ijav.com）。单一分类「免费视频」（与原 py 一致），数据走加密 JSON 接口（参数签名 + AES-256-CBC 加密请求、响应信封解密），播放为 getVideoUrl 接口现取 HLS 直链。由内置 py 蜘蛛改写。",
       "manifest": "https://idjsrc.web.zaka.live/packages/com.idj.ext.aijav.idjplugin"
-    },
-    {
-      "id": "com.idj.ext.aipornx",
-      "name": "AiPorn",
-      "version": "1.0.1",
-      "type": "video",
-      "adult": true,
-      "description": "AiPorn（aipornx.cc）。7 个分类与原 py 1:1，HTML 抓取列表/详情，播放走 huangguo.php 接口取 HLS 直链或站内媒体代理。由内置 py 蜘蛛改写。",
-      "manifest": "https://raw.githubusercontent.com/xinghe-814/chajian-cangku/main/plugins-custom/com.idj.ext.aipornx.idjplugin"
-    },
-    {
-      "id": "com.idj.ext.aisxpc",
-      "name": "Ai小视频",
-      "version": "1.0.1",
-      "type": "video",
-      "adult": true,
-      "description": "Ai小视频（aicjjc.cc）。4 个分类，HTML 解析列表/详情，黄果接口换 HLS 地址播放。由内置 py 蜘蛛改写。",
-      "manifest": "https://raw.githubusercontent.com/xinghe-814/chajian-cangku/main/plugins-custom/com.idj.ext.aisxpc.idjplugin"
     },
     {
       "id": "com.idj.ext.avyanjiuyuan",
@@ -273,15 +246,6 @@
       "manifest": "https://idjsrc.web.zaka.live/packages/com.idj.ext.ikunzy.idjplugin"
     },
     {
-      "id": "com.iduanju.hp.iwara",
-      "name": "Iwara",
-      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/official74/hp-iwara.idjplugin?v=1.0.1",
-      "type": "video",
-      "adult": true,
-      "version": "1.0.1",
-      "description": ""
-    },
-    {
       "id": "com.idj.bundled.jable",
       "name": "Jable",
       "manifest": "https://idjsrc.web.zaka.live/packages/com.idj.bundled.jable.idjplugin",
@@ -314,15 +278,6 @@
       "manifest": "https://idjsrc.web.zaka.live/packages/com.idj.bundled.javhd.idjplugin"
     },
     {
-      "id": "com.idj.ext.javhdtube",
-      "name": "JAVHDTube",
-      "version": "1.0.0",
-      "type": "video",
-      "adult": true,
-      "description": "JAVHDTube（javhdtube.com）。99 个分类（与原 py 固定分类表一致），HTML 解析列表/详情，详情页现取站内 get_file mp4 直链（经 302 到 privatehost CDN）。由内置 py 蜘蛛改写。",
-      "manifest": "https://idjsrc.web.zaka.live/packages/com.idj.ext.javhdtube.idjplugin"
-    },
-    {
       "id": "com.idj.ext.javmap",
       "name": "JAVMAP┃日本AV大全",
       "version": "1.0.0",
@@ -350,24 +305,6 @@
       "manifest": "https://idjsrc.web.zaka.live/packages/com.idj.ext.javmix.idjplugin"
     },
     {
-      "id": "com.idj.ext.javsiri",
-      "name": "JAVSiri",
-      "version": "1.0.0",
-      "type": "video",
-      "adult": true,
-      "description": "JAVSiri（javsiri.cc）。7 个分类与原 py 蜘蛛 CATS 1:1 对应，列表走站内 HTML 卡片解析，详情页 flashvar 现取 video_url（get_file mp4），play 把详情响应下发的 kt_acctoken 饼干随流 headers 交给播放器、经 302 落 cloud CDN 播放。由内置 py 蜘蛛改写。",
-      "manifest": "https://idjsrc.web.zaka.live/packages/com.idj.ext.javsiri.idjplugin"
-    },
-    {
-      "id": "com.idj.ext.javtiful",
-      "name": "JavTiful",
-      "version": "1.7.3",
-      "type": "video",
-      "adult": true,
-      "description": "【本插件由TG频道〖多多纯净软件分享〗提供，频道号@yydsys】\n\nJavTiful 日本向全站。推荐位、最新、本周/本月热门、有码、无码、去马赛克；关键词搜索；取流走播放票据换取签名 MP4 直链。",
-      "manifest": "https://idjsrc.web.zaka.live/packages/com.idj.ext.javtiful.idjplugin"
-    },
-    {
       "id": "com.idj.ext.javzw",
       "name": "Jav中文",
       "version": "1.0.0",
@@ -375,24 +312,6 @@
       "adult": true,
       "description": "Jav中文（javzw.cyou）。分类由站点接口实时返回（仅 video 模块，与原 py 一致），列表/详情/搜索走 AES 加密 JSON 接口，播放为详情现取的 HLS 直链。由内置 py 蜘蛛改写。",
       "manifest": "https://idjsrc.web.zaka.live/packages/com.idj.ext.javzw.idjplugin"
-    },
-    {
-      "id": "com.idj.ext.javmenu",
-      "name": "JAV目錄大全",
-      "version": "1.0.0",
-      "type": "video",
-      "adult": true,
-      "description": "JAV目錄大全（javmenu.com）。39 个分类与原 py 蜘蛛 CATS 1:1 对应（含重复项与语言入口），列表/搜索走站内 HTML 卡片解析，详情页现取 m3u8/mp4 直链播放（master 列表在 play 内预解析到子列表）。由内置 py 蜘蛛改写。",
-      "manifest": "https://idjsrc.web.zaka.live/packages/com.idj.ext.javmenu.idjplugin"
-    },
-    {
-      "id": "com.idj.ext.javfun",
-      "name": "JJavFun",
-      "version": "1.0.0",
-      "type": "video",
-      "adult": true,
-      "description": "JJavFun（en.javfun.me）。10 个分类与站导航一致（全部 + 8 个厂牌 + Jav Uncensored），播放走 get_sources 接口现取 MD5 签名地址、master 清单预解析到子清单。由内置 py 蜘蛛改写。",
-      "manifest": "https://idjsrc.web.zaka.live/packages/com.idj.ext.javfun.idjplugin"
     },
     {
       "id": "com.idj.ext.jkunzy",
@@ -413,15 +332,6 @@
       "manifest": "https://idjsrc.web.zaka.live/packages/com.idj.ext.jptt.idjplugin"
     },
     {
-      "id": "com.idj.ext.kanav",
-      "name": "KanAV",
-      "version": "1.0.5",
-      "type": "video",
-      "adult": true,
-      "description": "【本插件由TG频道〖多多纯净软件分享〗提供，频道号@yydsys】\n\nKanAV（kanav.ad）：中文字幕、日本无码、国产、自拍流出、探花、主播、动漫里番共 13 个分类，关键词搜索，支持翻页。列表和详情直接读页面，取流把播放页里那层编码解成 m3u8 交给播放器，秒开不中转。",
-      "manifest": "https://idjsrc.web.zaka.live/packages/com.idj.ext.kanav.idjplugin"
-    },
-    {
       "id": "com.idj.ext.kissjav",
       "name": "KissJAV",
       "version": "1.0.3",
@@ -438,15 +348,6 @@
       "adult": true,
       "description": "Komikindo（印尼语）成人漫画 / 同人 / 韩漫。图片需要 Referer，插件已处理。",
       "manifest": "https://idjsrc.web.zaka.live/packages/com.idj.bundled.komikindo.idjplugin"
-    },
-    {
-      "id": "com.iduanju.hp.koreanbj-recording",
-      "name": "KoreanBJ.club 录播",
-      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/official74/hp-koreanbj-recording.idjplugin?v=1.0.1",
-      "type": "video",
-      "adult": true,
-      "version": "1.0.1",
-      "description": ""
     },
     {
       "id": "com.idj.bundled.manga18fx",
@@ -483,15 +384,6 @@
       "adult": true,
       "version": "1.1.2",
       "description": "MissAV 视频"
-    },
-    {
-      "id": "com.idj.ext.mythav",
-      "name": "MythAV",
-      "version": "1.0.1",
-      "type": "video",
-      "adult": true,
-      "description": "MythAV（sdyoof.asia）。15 个分类（最新上传 + 12 个站内分类 + 国产传媒 + 标签），与原 py 蜘蛛分类 1:1；封面缓存地址解码回原图地址，详情页现取 m3u8 并在播放内预解析主清单到子清单。由内置 py 蜘蛛改写。",
-      "manifest": "https://raw.githubusercontent.com/xinghe-814/chajian-cangku/main/plugins-custom/com.idj.ext.mythav.idjplugin"
     },
     {
       "id": "com.iduanju.hp.nhentai",
@@ -674,15 +566,6 @@
       "adult": true,
       "description": "SupJav 免验证版（TG频道@yydsys 出品）。最新、无码、有码、中文字幕、素人、搜索；自动取播放页的 HLS 地址（720P），全程不需要过站点验证。",
       "manifest": "https://idjsrc.web.zaka.live/packages/com.idj.ext.supjav.idjplugin"
-    },
-    {
-      "id": "com.idj.ext.swagr",
-      "name": "SWAG资源合集",
-      "version": "1.0.0",
-      "type": "video",
-      "adult": true,
-      "description": "SWAG资源合集（zi.ri511.xyz）。热门/最新/推荐三页签加主播分类与站点导航 1:1（实时抓取、兜底 18 位主播），详情页现取预告片 mp4 直链播放。由内置 py 蜘蛛改写。",
-      "manifest": "https://idjsrc.web.zaka.live/packages/com.idj.ext.swagr.idjplugin"
     },
     {
       "id": "com.idj.ext.taiav",
@@ -1272,15 +1155,6 @@
       "manifest": "https://idjsrc.web.zaka.live/packages/com.iduanju.music.qishui.idjplugin"
     },
     {
-      "id": "com.idj.ext.hjapp",
-      "name": "海角社区┃App版",
-      "version": "1.0.0",
-      "type": "video",
-      "adult": true,
-      "description": "海角社区┃App版 (App/PWA 加密网关接口站)。协议由内置 jar 蜘蛛 ZakaHjAppAmns + ZakaSec 解码 1:1 还原: 网关 POST {api}/enc/{md5}, x-ph 头携带 AES-192-CBC 加密路由, body/响应同套密钥, 访客自动开号拿 JWT。分类 = 蜘蛛写死 5 个 (免费视频帖/视频帖/最新帖子/热门帖子/仅预览·视频频道) + 接口动态版块 (实测 3 个: 海角社区/有偿服务/图文福利); 列表/搜索走 /post/list, 帖子详情取 videoList 直链, 视频频道走 /video/recommendation + /video/detail/v2 的 previewVideoLink。付费帖只下发预览流, 不绕墙。纯图文帖无视频地址, 只在简介列图集。封面图床字节被站方固定异或扰码, 与原蜘蛛一样直出原址 (宿主无图片解扰能力)。由内置 jar 蜘蛛 ZakaHjAppAmns 改写。",
-      "manifest": "https://idjsrc.web.zaka.live/packages/com.idj.ext.hjapp.idjplugin"
-    },
-    {
       "id": "com.idj.msxhm",
       "name": "漫小肆韓漫",
       "manifest": "https://idjsrc.web.zaka.live/packages/com.idj.msxhm.idjplugin",
@@ -1651,15 +1525,6 @@
       "adult": true,
       "description": "黄果漫剧（接口站，设备令牌鉴权）。2 个分类：成人漫剧、黑网红料；漫剧多集连载，免费集可播、VIP 集在集名标 ·VIP。播放为 AES-128 加密 HLS（密钥由播放器按清单地址自取）。由内置 py 蜘蛛改写。",
       "manifest": "https://idjsrc.web.zaka.live/packages/com.idj.ext.huangguomanju.idjplugin"
-    },
-    {
-      "id": "com.idj.ext.hgdjv",
-      "name": "黄果短剧视频",
-      "version": "1.0.0",
-      "type": "video",
-      "adult": true,
-      "description": "黄果短剧视频（内置 jar 站 ZakaHgdjV 改写）。接口域名走 crks.json 分发加 /api/sys/live 探活（回退线路域名随机子域），游客登录走 jar 同款 AES-ECB 加密契约，接口 encData 用令牌片段 AES-CBC 解密（插件内自带 AES 实现）；分类照 /api/video/classifyList 全量 11 个（短剧精选/魔改短剧/小编推荐/伦理之爱/国产精选/动漫/网黄精选/新番AV/原创传媒/欧美精选/禁区），不删减不合并；列表 /api/video/getVideoList、搜索 /api/search/keyWord、详情 /api/video/getVideoById（serialVideos 为分集）；播放走 jar 的签名网关 /api/v2/m3u8/play（HMAC-SHA256 签名加 authKey），主清单在 play 内预解析到子清单。封面照 jar 走 hgimg.ystv.top 图片代理（图床原图为加密块、代理还原，图床域名轮换）。",
-      "manifest": "https://idjsrc.web.zaka.live/packages/com.idj.ext.hgdjv.idjplugin"
     },
     {
       "id": "com.eric.idj.huanggua",
