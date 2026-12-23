@@ -1,4 +1,5 @@
 {
+  "updated": "2026-12-23",
   "plugins": [
     {
       "id": "com.idj.ext.18av",
@@ -1995,7 +1996,96 @@
       "adult": true,
       "description": "",
       "manifest": "https://raw.githubusercontent.com/gumenglanhu/idj-plugins/main/plugins/heitaodj/manifest.json"
+    },
+    {
+      "id": "com.idj.ext.tnaflix",
+      "name": "TNAFlix",
+      "version": "1.0.0",
+      "type": "video",
+      "adult": true,
+      "description": "TNAFlix（tnaflix.com）。免费综合录播，欧美为主；播放取签名 MP4 直链，六档 144p–1080p，实测 1080p（1920×1080）。",
+      "manifest": "https://raw.githubusercontent.com/xinghe-814/chajian-cangku/main/plugins-custom/com.idj.ext.tnaflix.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.beeg",
+      "name": "Beeg",
+      "version": "1.0.0",
+      "type": "video",
+      "adult": true,
+      "description": "Beeg（beeg.com）。免费综合录播；搜索仅支持英文标签（如 big tits、latina），中文关键词搜不到（站方接口限制）；播放 HLS，实测 1080p。",
+      "manifest": "https://raw.githubusercontent.com/xinghe-814/chajian-cangku/main/plugins-custom/com.idj.ext.beeg.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.chaturbate",
+      "name": "Chaturbate",
+      "version": "1.0.0",
+      "type": "live",
+      "adult": true,
+      "description": "Chaturbate（chaturbate.com）。全球最大免费直播；免费房间 HLS，实测最高 720p；本站间歇性跳年龄确认页，插件已加一次重试。",
+      "manifest": "https://raw.githubusercontent.com/xinghe-814/chajian-cangku/main/plugins-custom/com.idj.ext.chaturbate.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.xhamsterlive",
+      "name": "XHAMSTER Live",
+      "version": "1.0.0",
+      "type": "live",
+      "adult": true,
+      "description": "XHAMSTER Live（xhamsterlive.com）。xHamster 直播区；免费房间 HLS，实测最高 720p（竖屏 720×960）。",
+      "manifest": "https://raw.githubusercontent.com/xinghe-814/chajian-cangku/main/plugins-custom/com.idj.ext.xhamsterlive.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.javgg",
+      "name": "JavGG",
+      "version": "1.0.0",
+      "type": "video",
+      "adult": true,
+      "description": "JavGG（javgg.com）。日系免费；播放 720p 直链，实测 h264 1280×720。",
+      "manifest": "https://raw.githubusercontent.com/xinghe-814/chajian-cangku/main/plugins-custom/com.idj.ext.javgg.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.pandalive",
+      "name": "PandaLive",
+      "version": "1.0.0",
+      "type": "live",
+      "adult": true,
+      "description": "PandaLive（pandalive.co.kr）。韩国女主播直播；免费房间 HLS 五档，实测 720p；部分房间需验证或购票。",
+      "manifest": "https://raw.githubusercontent.com/xinghe-814/chajian-cangku/main/plugins-custom/com.idj.ext.pandalive.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.afreecatv",
+      "name": "AfreecaTV",
+      "version": "1.0.0",
+      "type": "live",
+      "adult": true,
+      "description": "AfreecaTV / SOOP（sooplive.com）。韩国最大直播平台；免费房间 HLS，实测 1080p；成人分类房间需登录/订阅，插件会提示。",
+      "manifest": "https://raw.githubusercontent.com/xinghe-814/chajian-cangku/main/plugins-custom/com.idj.ext.afreecatv.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.asmone",
+      "name": "ASMR.one",
+      "version": "1.0.0",
+      "type": "music",
+      "adult": true,
+      "description": "ASMR.one（asmr.one）。全球最大免费 ASMR 站，中日英音声；MP3 320kbps 实测；总量 62,978 部。",
+      "manifest": "https://raw.githubusercontent.com/xinghe-814/chajian-cangku/main/plugins-custom/com.idj.ext.asmone.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.asmrpw",
+      "name": "ASMR基佬中心",
+      "version": "1.0.0",
+      "type": "music",
+      "adult": true,
+      "description": "ASMR.pw（asmr.pw）。日系同人音声合集，免费；MP3 直链，实测 320kbps。",
+      "manifest": "https://raw.githubusercontent.com/xinghe-814/chajian-cangku/main/plugins-custom/com.idj.ext.asmrpw.idjplugin"
+    },
+    {
+      "id": "com.idj.bundled.91porn",
+      "name": "91Porn",
+      "version": "1.0.0",
+      "type": "video",
+      "adult": true,
+      "description": "91Porn 视频列表、分类、搜索、账号状态与播放地址解析。2026-12-23 按实测重建（新片 10 天内仅限登录，游客可看老片）。",
+      "manifest": "https://raw.githubusercontent.com/xinghe-814/chajian-cangku/main/plugins-custom/com.idj.bundled.91porn.idjplugin"
     }
-  ],
-  "updated": "2026-12-23"
+  ]
 }
