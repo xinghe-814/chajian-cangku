@@ -2027,7 +2027,7 @@
     {
       "id": "com.idj.ext.asmone",
       "name": "ASMR.one",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "type": "video",
       "adult": true,
       "description": "ASMR.one（asmr.one）。全球最大免费 ASMR 站，中日英音声；MP3 320kbps 实测；总量 62,978 部。",
@@ -2036,7 +2036,7 @@
     {
       "id": "com.idj.ext.asmrpw",
       "name": "ASMR基佬中心",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "type": "video",
       "adult": true,
       "description": "ASMR.pw（asmr.pw）。日系同人音声合集，免费；MP3 直链，实测 320kbps。",
