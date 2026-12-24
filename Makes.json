@@ -495,15 +495,6 @@
       "description": "RedTube 视频"
     },
     {
-      "id": "com.idj.ext.rouav",
-      "name": "rouAV",
-      "version": "1.0.3",
-      "type": "video",
-      "adult": true,
-      "description": "rouAV（肉视频，site2.321av.cc；99dh 的“肉视频”与“rouAV”为同一站）。国产AV/日本/自拍流出/探花/OnlyFans/其他。播放走 rou123.top→rou666.net 真 m3u8。2026-11-27 返工复检全链再验通过（列表/分类翻页/搜索/详情/真播首分片）；v1.0.2 删未验通的 eval 兜底分支、media 清单补现行图床与分片 CDN 池。封面为站方图床原样签名地址。摸站手写。",
-      "manifest": "https://raw.githubusercontent.com/xinghe-814/chajian-cangku/main/plugins-custom/com.idj.ext.rouav.idjplugin"
-    },
-    {
       "id": "com.iduanju.hp.rule34video",
       "name": "Rule34Video",
       "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/official74/hp-rule34video.idjplugin?v=1.0.1",
@@ -531,15 +522,6 @@
       "manifest": "https://idjsrc.web.zaka.live/packages/com.iduanju.hp.soop.idjplugin"
     },
     {
-      "id": "com.iduanju.hp.spankbang",
-      "name": "SpankBang",
-      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/official74/hp-spankbang.idjplugin?v=1.0.1",
-      "type": "video",
-      "adult": true,
-      "version": "1.0.1",
-      "description": ""
-    },
-    {
       "id": "com.idj.bundled.ssis",
       "name": "SSIS1",
       "manifest": "https://raw.githubusercontent.com/xinghe-814/chajian-cangku/main/plugins-custom/com.idj.bundled.ssis.idjplugin",
@@ -558,15 +540,6 @@
       "description": "StripChat 公开直播插件，支持主播分类、搜索、详情及 HLS 多清晰度解析。",
       "category": "video",
       "author": "Eric"
-    },
-    {
-      "id": "com.idj.ext.supjav",
-      "name": "SupJav",
-      "version": "1.2.3",
-      "type": "video",
-      "adult": true,
-      "description": "SupJav 免验证版（TG频道@yydsys 出品）。最新、无码、有码、中文字幕、素人、搜索；自动取播放页的 HLS 地址（720P），全程不需要过站点验证。",
-      "manifest": "https://idjsrc.web.zaka.live/packages/com.idj.ext.supjav.idjplugin"
     },
     {
       "id": "com.idj.ext.taiav",
@@ -2032,15 +2005,6 @@
       "adult": true,
       "description": "XHAMSTER Live（xhamsterlive.com）。xHamster 直播区；免费房间 HLS，实测最高 720p（竖屏 720×960）。",
       "manifest": "https://raw.githubusercontent.com/xinghe-814/chajian-cangku/main/plugins-custom/com.idj.ext.xhamsterlive.idjplugin"
-    },
-    {
-      "id": "com.idj.ext.javgg",
-      "name": "JavGG",
-      "version": "1.0.0",
-      "type": "video",
-      "adult": true,
-      "description": "JavGG（javgg.com）。日系免费；播放 720p 直链，实测 h264 1280×720。",
-      "manifest": "https://raw.githubusercontent.com/xinghe-814/chajian-cangku/main/plugins-custom/com.idj.ext.javgg.idjplugin"
     },
     {
       "id": "com.idj.ext.pandalive",
