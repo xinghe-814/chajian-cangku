@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "plugins": [
     {
       "id": "com.idj.ext.18av",
@@ -1865,29 +1865,29 @@
     {
       "id": "com.idj.bundled.91duanju",
       "name": "91短剧",
-      "version": "1.0.30",
+      "version": "1.0.31",
       "type": "video",
       "adult": true,
       "description": "",
-      "manifest": "https://raw.githubusercontent.com/gumenglanhu/idj-plugins/main/plugins/91duanju/manifest.json"
+      "manifest": "https://raw.githubusercontent.com/xinghe-814/chajian-cangku/main/plugins-custom/com.idj.bundled.91duanju.idjplugin"
     },
     {
       "id": "com.idj.bundled.xiaohuangya",
       "name": "小黄鸭",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "type": "video",
       "adult": true,
       "description": "",
-      "manifest": "https://raw.githubusercontent.com/gumenglanhu/idj-plugins/main/plugins/xiaohuangya/manifest.json"
+      "manifest": "https://raw.githubusercontent.com/xinghe-814/chajian-cangku/main/plugins-custom/com.idj.bundled.xiaohuangya.idjplugin"
     },
     {
       "id": "com.idj.bundled.xingseba",
       "name": "杏色吧",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "type": "video",
       "adult": true,
       "description": "",
-      "manifest": "https://raw.githubusercontent.com/gumenglanhu/idj-plugins/main/plugins/xingseba/manifest.json"
+      "manifest": "https://raw.githubusercontent.com/xinghe-814/chajian-cangku/main/plugins-custom/com.idj.bundled.xingseba.idjplugin"
     },
     {
       "id": "com.idj.ext.591av",
@@ -1910,11 +1910,11 @@
     {
       "id": "com.idj.ext.heitaodj",
       "name": "黑桃短剧",
-      "version": "1.0.13",
+      "version": "1.0.14",
       "type": "video",
       "adult": true,
       "description": "",
-      "manifest": "https://raw.githubusercontent.com/gumenglanhu/idj-plugins/main/plugins/heitaodj/manifest.json"
+      "manifest": "https://raw.githubusercontent.com/xinghe-814/chajian-cangku/main/plugins-custom/com.idj.ext.heitaodj.idjplugin"
     },
     {
       "id": "com.idj.ext.tnaflix",
