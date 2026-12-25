@@ -967,24 +967,6 @@
       "description": "有料视频：13 个分类 + 最新更新；详情播完整全片（试看地址同目录换 index.m3u8）。本版封面改为本站托管的公开图（原站图片是加密数据，播放器直接加载会空白），全站 2.9 万部封面已镜像。"
     },
     {
-      "id": "com.idj.ext.xingbazy",
-      "name": "杏吧资源",
-      "version": "1.0.1",
-      "type": "video",
-      "adult": true,
-      "description": "杏吧资源（xingba111.com）。41 个分类（与原 py 完全一致：接口 class 实时返回、兜底同 py，旗标过滤照搬），MacCMS 资源接口（JSON 主、XML 备）列表/详情/搜索，列表无封面时经详情补封面（同 py），播放为详情直给的 m3u8 主清单、play 内预解析到子清单。由内置 py 蜘蛛改写。",
-      "manifest": "https://raw.githubusercontent.com/xinghe-814/chajian-cangku/main/plugins-custom/com.idj.ext.xingbazy.idjplugin"
-    },
-    {
-      "id": "com.idj.ext.jipinzy",
-      "name": "极品资源",
-      "version": "1.0.0",
-      "type": "video",
-      "adult": true,
-      "description": "极品资源（jipinvip1.com）。41 个分类（与原 py 完全一致：接口 class 实时返回、兜底分类同 py，旗标过滤同 py），MacCMS 资源接口（JSON 主、XML 备）列表/详情/搜索，列表无封面时经详情补封面（同 py），播放为详情直给的 m3u8 直链（master 主清单在 play 内预解析到子清单）。由内置 py 蜘蛛改写。",
-      "manifest": "https://idjsrc.web.zaka.live/packages/com.idj.ext.jipinzy.idjplugin"
-    },
-    {
       "id": "com.idj.bundled.guoguo",
       "name": "果果短剧",
       "manifest": "https://raw.githubusercontent.com/xinghe-814/chajian-cangku/main/plugins-custom/com.idj.bundled.guoguo.idjplugin",
@@ -1010,15 +992,6 @@
       "adult": true,
       "description": "欢爱。17 个分类与站导航一致，接口自动注册取令牌，列表/详情/搜索走站点 JSON 接口；播放先验试看，短预告时按原 py 流程领邀请奖励购片解锁完整版。由内置 py 蜘蛛改写。",
       "manifest": "https://idjsrc.web.zaka.live/packages/com.idj.ext.huai.idjplugin"
-    },
-    {
-      "id": "com.idj.ext.guohnsqj",
-      "name": "欲望乐园",
-      "version": "1.0.0",
-      "type": "video",
-      "adult": true,
-      "description": "欲望乐园（接口 zdap.gkquu.cn:4438，站点 guohnsqj.hdyubao.cyou）。1 个分类「全部视频」与原 py 完全一致，列表/详情/搜索走签名接口（returnData 可能 AES-CBC 加密），播放为详情现取 videoUrlOne/videoUrlTwo 直链。由内置 py 蜘蛛改写。",
-      "manifest": "https://idjsrc.web.zaka.live/packages/com.idj.ext.guohnsqj.idjplugin"
     },
     {
       "id": "com.idj.ext.muzi",
@@ -1256,15 +1229,6 @@
       "adult": true
     },
     {
-      "id": "com.idj.ext.mtav",
-      "name": "蜜桃视频",
-      "version": "1.0.0",
-      "type": "video",
-      "adult": true,
-      "description": "蜜桃视频（mtav.art）。3 个分类（与原 py 完全一致：视频一区/视频二区/视频三区），HTML 列表/详情/搜索解析，详情页 var uul 提取 m3u8 直链播放。由内置 py 蜘蛛改写。",
-      "manifest": "https://idjsrc.web.zaka.live/packages/com.idj.ext.mtav.idjplugin"
-    },
-    {
       "id": "com.idj.bundled.xigua",
       "name": "西瓜短剧",
       "manifest": "https://raw.githubusercontent.com/xinghe-814/chajian-cangku/main/plugins-custom/com.idj.bundled.xigua.idjplugin",
@@ -1429,24 +1393,6 @@
       "adult": true,
       "description": "黑料不打烊（hl365.com）。分类与站点导航 1:1 共 23 类（今日看料/优选投放/每日大赛/AI短剧/每日热瓜/黑料大事/热门吃瓜/反差女神/学院热瓜/网红吃瓜/撸友看片/海角乱伦/黑料杂谈/探花大全/网黄专辑/明星吃瓜/av解说/原创投稿/性爱技巧/偷拍盗摄/官场秘闻/禁播动漫/PMV混剪）。Typecho 博客 HTML 解析列表，详情页 DPlayer 配置直取 m3u8（含加密地址 AES 解密兜底，同内置 jar 蜘蛛），play 内主清单预解析到子清单。由内置 jar 蜘蛛 ZakaHl365Amns 改写。",
       "manifest": "https://idjsrc.web.zaka.live/packages/com.idj.ext.hl365.idjplugin"
-    },
-    {
-      "id": "com.idj.ext.69ck",
-      "name": "黄色仓库",
-      "version": "1.0.1",
-      "type": "video",
-      "adult": true,
-      "description": "🔞👑帝皇影视┃黄色仓库（69ck，站点品牌黄色仓库/hsck）。MacCMS 接口站：入口域名经 301 跳转轮换镜像（*.9992hsck.cc/*.9939hsck.cc），/api.php/provide/vod/ 接口出列表/详情/搜索，播放为 dplayer 线直给 m3u8；接口无数据时回退网页版解析（stui 卡片+播放页 video_url）。分类与内置 jar 蜘蛛 Zaka69ckAmns 1:1：🏠最近更新+9 个主分类（最近更新/无码中文字幕/有码中文字幕/日本无码/日本有码/骑兵破解/国产视频/欧美高清/动漫剧情）+18 个厂牌搜索类。由内置 jar 蜘蛛 Zaka69ckAmns 改写。",
-      "manifest": "https://raw.githubusercontent.com/xinghe-814/chajian-cangku/main/plugins-custom/com.idj.ext.69ck.idjplugin"
-    },
-    {
-      "id": "com.idj.ext.hsck",
-      "name": "黄色仓库②",
-      "version": "1.0.1",
-      "type": "video",
-      "adult": true,
-      "description": "🔞👑帝皇影视┃黄色仓库②（hsck123.com，HTML 直解站）。与黄色仓库资源站（hsckzy，MacCMS 资源接口）及黄色仓库（69ck，MacCMS provide 接口）是三个不同站、不同协议，本插件按内置 jar 蜘蛛 ZakaHsckAmns 独立还原：蜘蛛只有 1 个分类『最新』，首页即列表、/?p=N 翻页（实测 totalPages 88），搜索走 /?p=N&search2=ndafeoafa&search= 盐值参数，详情 /view/?id= 页内 video_img 标签 alt 为封面、src 为直给 m3u8。由内置 jar 蜘蛛 ZakaHsckAmns 改写。",
-      "manifest": "https://raw.githubusercontent.com/xinghe-814/chajian-cangku/main/plugins-custom/com.idj.ext.hsck.idjplugin"
     },
     {
       "id": "com.idj.ext.xhy11",
