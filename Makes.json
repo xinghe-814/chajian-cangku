@@ -542,15 +542,6 @@
       "manifest": "https://idjsrc.web.zaka.live/packages/com.idj.ext.taiav.idjplugin"
     },
     {
-      "id": "com.idj.ext.tokyomotion",
-      "name": "TokyoMotion",
-      "version": "1.0.0",
-      "type": "video",
-      "adult": true,
-      "description": "TokyoMotion（tokyomotion.net）。10 个分类与原 py 完全一致（最新视频 + Amateur/Asian/Euro/HENTAI/Homemade/JAV/Pissing/Voyeur/WebCam），列表走 HTML 卡片解析、详情页现取 vsrc 直链并跟随跳转到 wwwNN 子域 mp4 播放。由内置 py 蜘蛛改写。",
-      "manifest": "https://idjsrc.web.zaka.live/packages/com.idj.ext.tokyomotion.idjplugin"
-    },
-    {
       "id": "com.idj.ext.topjav",
       "name": "TopJAV",
       "version": "1.0.0",
@@ -558,15 +549,6 @@
       "adult": true,
       "description": "TopJAV（topjav.tv）。16 个分类（与原 py 完全一致：人気/修正/無修正/モザイク破壊 + 12 个 genre），HTML 列表/详情/搜索解析，详情页 file: f() 载荷解码出 m3u8 直链播放。由内置 py 蜘蛛改写。",
       "manifest": "https://idjsrc.web.zaka.live/packages/com.idj.ext.topjav.idjplugin"
-    },
-    {
-      "id": "com.idj.bundled.whos",
-      "name": "Whos.tv",
-      "version": "1.0.4",
-      "type": "video",
-      "adult": true,
-      "description": "Whos.tv：日系 AV 影片库；列表 /videos（每页 12 条），分页 /videos/page-{n}?page={n}，搜索 /videos?q=；详情 /videos/{番号}/，播放页 <video-player> 内 <source> 的 v.hersav.me m3u8（无加密、无到期时间戳）。",
-      "manifest": "https://idjsrc.web.zaka.live/packages/com.idj.bundled.whos.idjplugin"
     },
     {
       "id": "com.idj.bundled.wowxxx",
@@ -585,15 +567,6 @@
       "description": "xbook小说（xbookcn.net）只读源：长篇目录、短篇 8 分类、双站搜索、详情、目录与正文；长篇按 label 目录分章，短篇一帖一篇",
       "type": "novel",
       "adult": true
-    },
-    {
-      "id": "com.idj.ext.xhamster",
-      "name": "xHamster",
-      "version": "1.0.0",
-      "type": "video",
-      "adult": true,
-      "description": "xHamster（xhamster.com）。13 个分类，列表走内嵌 JSON videoThumbProps，详情取 xhcdn m3u8（6 档 144p–2160p）。2026-11-24 摸站。首页 / 是年龄验证墙，插件改用 /newest。",
-      "manifest": "https://idjsrc.web.zaka.live/packages/com.idj.ext.xhamster.idjplugin"
     },
     {
       "id": "com.idj.bundled.xnxx",
@@ -623,15 +596,6 @@
       "adult": true,
       "version": "1.0.1",
       "description": ""
-    },
-    {
-      "id": "com.idj.ext.yesporn",
-      "name": "YesPorn",
-      "version": "1.0.0",
-      "type": "video",
-      "adult": true,
-      "description": "YesPorn（xyesporn.com，KVS 站）。57 个分类 + 最新，详情页 flashvars 取最高画质 mp4 直链（本机出口取流 404，需站方会话 Cookie，待手机终验）。摸站手写。",
-      "manifest": "https://idjsrc.web.zaka.live/packages/com.idj.ext.yesporn.idjplugin"
     },
     {
       "id": "com.idj.bundled.youporn",
