@@ -1402,24 +1402,6 @@
       "manifest": "https://raw.githubusercontent.com/xinghe-814/chajian-cangku/main/plugins-custom/com.idj.ext.madou.idjplugin"
     },
     {
-      "id": "com.idj.ext.hgaidj",
-      "name": "黄果AV片库",
-      "version": "1.0.3",
-      "type": "video",
-      "adult": true,
-      "description": "黄果AV片库（hgaidjzun.lol，备用镜像 xynvpcx1001.buzz）。国产自拍/偷拍/传媒、日本有码/无码、中文字幕、人妻熟女、主播大秀、网曝黑料等 34 个站点官方分类，列表/搜索走 /hunt 接口并解析分页控件判断是否还有下一页；详情一次请求 /play/id/<id> 取标题、封面、简介、分类与 playUrl，主清单在 play 内预解析到子清单；流与封面为多 CDN 轮换域名，权限按实测根域以 *. 形态覆盖。1.0.1：改名为「黄果AV片库」（站点内容为综合成人视频，不是 AI 短剧，原名与内容/分类不符）；分类改为固定白名单，不再把首页热词标签当分类（原版会抓出 60+ 条标签，含大量无关及违规标题）；翻页改用分页控件判断（原版 hasMore 恒为 true，翻到底后无限重复最后一页）；搜索改走 /hunt/<关键词>（原版少 .html、只有 30 条且不支持翻页）；详情合并为单次请求并补全封面 JSON-LD 字段、简介去噪、面包屑分类写入 tags；播放/封面域名权限由 14 条扩到实测 92 个域名的根域+子域；主域不通自动切镜像；429/5xx 退避重试。1.0.2：自托管到作者仓库（包地址与更新地址改为本仓库 plugins-custom/，不再指向 Zaka 原版）；新增内容过滤：列表/搜索/详情标题含未成年相关关键词（幼女/萝莉/未成年/高中生/初中生/小学生/校园/学生妹/女学生等 36 个词）直接隐藏，搜索词含这些词直接返回空结果。1.0.3：修复列表三处问题——(1)去重：站点同一视频多 id 重复上架，列表按标题再去重一次（实测 国产视频 30→25、每日最新 30→22）；(2)分类：国产/日本分区页按标题筛掉明显串区的视频（韩国/日本字样、日番编号如 TEM088），每日最新与搜索不筛；(3)标题清洗：去掉站点插的杂字（视4频/视う频/视.频→视频、c产→国产、汉字间的点）；内容过滤新增 学妹/学弟/校服/jk 共 40 个词，且按去杂字后的标题匹配（防 未.成.年 这类拆字绕过）。封面加载不完整是站点图床（ckbhjpg1.top 等）本身连不上，镜像站用同一批图床地址，插件侧无法修复。",
-      "manifest": "https://raw.githubusercontent.com/xinghe-814/chajian-cangku/main/plugins-custom/com.idj.ext.hgaidj.idjplugin"
-    },
-    {
-      "id": "com.idj.ext.huangguomanju",
-      "name": "黄果漫剧",
-      "version": "1.0.0",
-      "type": "video",
-      "adult": true,
-      "description": "黄果漫剧（接口站，设备令牌鉴权）。2 个分类：成人漫剧、黑网红料；漫剧多集连载，免费集可播、VIP 集在集名标 ·VIP。播放为 AES-128 加密 HLS（密钥由播放器按清单地址自取）。由内置 py 蜘蛛改写。",
-      "manifest": "https://idjsrc.web.zaka.live/packages/com.idj.ext.huangguomanju.idjplugin"
-    },
-    {
       "id": "com.eric.idj.huanggua",
       "name": "黄瓜短剧",
       "manifest": "https://raw.githubusercontent.com/xinghe-814/chajian-cangku/main/plugins-custom/com.eric.idj.huanggua.idjplugin",
@@ -1429,15 +1411,6 @@
       "description": "黄瓜短剧官方主站固定为 hgdju.com；支持内容线与官网题材标签分类的完整列表及分页，保留真实分类与 TOP5 轮播，竖版海报按 portrait 显示。",
       "category": "shortdrama",
       "author": "iDuanJu 社区移植"
-    },
-    {
-      "id": "com.idj.ext.huangguazy",
-      "name": "黄瓜资源",
-      "version": "1.0.0",
-      "type": "video",
-      "adult": true,
-      "description": "黄瓜资源（wap.huangguazy7.cc，镜像 gua.huangguazy8.cc）。7 个分类与站导航 1:1（黄瓜/番号/不卡/玉兔/裤子/森林/163 资源），网页解析取 player_aaaa 的 m3u8 播放，master 清单在 play 内预解析。由内置 py 蜘蛛改写。",
-      "manifest": "https://idjsrc.web.zaka.live/packages/com.idj.ext.huangguazy.idjplugin"
     },
     {
       "id": "com.idj.ext.hsckzy",
@@ -1476,15 +1449,6 @@
       "manifest": "https://raw.githubusercontent.com/xinghe-814/chajian-cangku/main/plugins-custom/com.idj.ext.hsck.idjplugin"
     },
     {
-      "id": "com.idj.ext.qishe",
-      "name": "🔞妻社",
-      "version": "1.0.1",
-      "type": "video",
-      "adult": true,
-      "description": "🔞妻社┃qishe（论坛帖子站，蜘蛛 ZakaQiSheAmns）。分类与原蜘蛛 1:1 共 13 个：首页推荐 + 淫妻分享/绿帽献妻/夫妻交换等 12 个版块；接口 {host}/source/plugin/qsts_app/index.php/ 下 post.getIndexList / postlist.getThreadList，MD5 签名（domain=qs.qsh52693.org.cn），列表帖子附件直出 m3u8/mp4 与封面图，无视频附件的图文帖 play 如实报错；站方无搜索方法（原蜘蛛搜索恒空）。与订阅已有 com.idj.ext.qiyoushe（妻友社）经逐项比对为不同站不同协议（见 verdict），不属已覆盖。由 CatVod 蜘蛛 ZakaQiSheAmns 改写。",
-      "manifest": "https://raw.githubusercontent.com/xinghe-814/chajian-cangku/main/plugins-custom/com.idj.ext.qishe.idjplugin"
-    },
-    {
       "id": "com.idj.ext.xhy11",
       "name": "🔞小黄鸭",
       "version": "1.0.2",
@@ -1503,15 +1467,6 @@
       "manifest": "https://raw.githubusercontent.com/xinghe-814/chajian-cangku/main/plugins-custom/com.idj.ext.69vj.idjplugin"
     },
     {
-      "id": "com.idj.ext.go2av",
-      "name": "Go2AV",
-      "version": "1.0.1",
-      "type": "video",
-      "adult": true,
-      "description": "🔞GO2AV┃工口エロ（go2av.com 移动版 /m/，HTML 直解站）。分类与内置 jar 蜘蛛 1:1：🆕 最新/🈶 中文字幕/🎬 有碼AV/🔓 無碼AV 共 4 类；详情页两层 iframe（av99.us 播放器 → xvideos embedframe）取 setVideoHLS 多档 HLS 与高/低清 MP4，play 内验清单、签名过期时回 embed 页现场重签、主清单预解析到最高码率子清单。由内置 jar 蜘蛛 ZakaGo2avAmns 改写。",
-      "manifest": "https://raw.githubusercontent.com/xinghe-814/chajian-cangku/main/plugins-custom/com.idj.ext.go2av.idjplugin"
-    },
-    {
       "id": "com.idj.ext.javwine",
       "name": "JAVWine",
       "version": "1.0.1",
@@ -1527,15 +1482,6 @@
       "type": "video",
       "adult": false,
       "version": "1.0.3",
-      "description": ""
-    },
-    {
-      "id": "com.iduanju.video.kanju.adult",
-      "name": "看剧AI · 午夜剧场",
-      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/official74/kanju-adult.idjplugin?v=1.0.4",
-      "type": "video",
-      "adult": true,
-      "version": "1.0.4",
       "description": ""
     },
     {
@@ -1590,15 +1536,6 @@
       "type": "video",
       "adult": true,
       "version": "1.0.14",
-      "description": ""
-    },
-    {
-      "id": "com.idj.cg.57chigua",
-      "name": "57吃瓜",
-      "manifest": "https://cdn.jsdelivr.net/gh/9889680-pixel/iduanju-plugins@main/hamo-hawk/57chigua.idjplugin?v=1.0.1",
-      "type": "video",
-      "adult": true,
-      "version": "1.0.1",
       "description": ""
     },
     {
@@ -1852,15 +1789,6 @@
       "adult": true,
       "description": "",
       "manifest": "https://raw.githubusercontent.com/xinghe-814/chajian-cangku/main/plugins-custom/com.idj.bundled.xingseba.idjplugin"
-    },
-    {
-      "id": "com.idj.ext.591av",
-      "name": "591AV",
-      "version": "1.0.12",
-      "type": "video",
-      "adult": true,
-      "description": "",
-      "manifest": "https://raw.githubusercontent.com/gumenglanhu/idj-plugins/main/plugins/591av/manifest.json"
     },
     {
       "id": "com.idj.ext.heitaodj",
