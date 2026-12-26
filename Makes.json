@@ -1487,6 +1487,15 @@
       "adult": true,
       "description": "91Porn 视频列表、分类、搜索、账号状态与播放地址解析。2026-12-23 按实测重建（新片 10 天内仅限登录，游客可看老片）。",
       "manifest": "https://raw.githubusercontent.com/xinghe-814/chajian-cangku/main/plugins-custom/com.idj.bundled.91porn.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.youzi",
+      "name": "柚子短剧",
+      "version": "1.0.0",
+      "type": "shortdrama",
+      "adult": true,
+      "description": "柚子短剧（youzidj.com）：AI短剧 / AI换脸 / AI成人视频，游客免费，播放走站方授权接口（访客会话 + playback 授权）。注意：全站内容均为 AI 生成，不是真人实拍。",
+      "manifest": "https://raw.githubusercontent.com/xinghe-814/chajian-cangku/main/plugins-custom/com.idj.ext.youzi.idjplugin"
     }
   ]
 }
