@@ -1487,6 +1487,24 @@
       "adult": true,
       "description": "51短剧（51djweb.com）：51原创 / AI成人短剧 / AI成人漫剧 / AI换脸 / AI魔改，游客免费，播放走站方 /api/videos/:id/play 签名 HLS。注意：全站内容均为 AI 生成，不是真人实拍。",
       "manifest": "https://raw.githubusercontent.com/xinghe-814/chajian-cangku/main/plugins-custom/com.idj.ext.dj51.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.eroasmr",
+      "name": "EroASMR",
+      "version": "1.0.0",
+      "type": "video",
+      "adult": true,
+      "description": "EroASMR（eroasmr.com）：ASMR 成人视频专站，耳语 JOI / 角色扮演 / 口部音 / 呻吟 / 1小时+长片等 9 个分类，全免费无账号，视频页直给 mp4。",
+      "manifest": "https://raw.githubusercontent.com/xinghe-814/chajian-cangku/main/plugins-custom/com.idj.ext.eroasmr.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.asmrhoney",
+      "name": "ASMRHoney",
+      "version": "1.0.0",
+      "type": "video",
+      "adult": true,
+      "description": "ASMRHoney（asmrhoney.com）：ASMR 视频聚合站，耳舔 / 耳语 / 角色扮演 / 按摩 / 接吻等 26 个分类，全免费无账号，视频直给 1080p mp4。提醒：该站 2026 年 5 月才注册，站内没有演员年龄/知情同意核验的明确说明。",
+      "manifest": "https://raw.githubusercontent.com/xinghe-814/chajian-cangku/main/plugins-custom/com.idj.ext.asmrhoney.idjplugin"
     }
   ]
 }
