@@ -1093,15 +1093,6 @@
       "manifest": "https://idjsrc.web.zaka.live/packages/com.idj.ext.hl365.idjplugin"
     },
     {
-      "id": "com.idj.ext.xhy11",
-      "name": "🔞小黄鸭",
-      "version": "1.0.2",
-      "type": "video",
-      "adult": true,
-      "description": "🔞小黄鸭┃xhy11（www.xhy11.cc，MacCMS 站）。分类与内置 jar 蜘蛛 ZakaXhyAmns 1:1 写死 24 个（全部视频/自拍偷拍/伦理禁忌/…/重口猎奇）；页面正文经 atob 混淆下发，插件内解混淆后按原蜘蛛正则解析列表/搜索；详情与播放走播放页 player_aaaa（vod_data/poster/url），m3u8 为 AES-128 加密 HLS（密钥在播放列表内、播放器原生解）；主域空列表时按原蜘蛛换镜像 xhy.one 兜底。由内置 jar 蜘蛛 ZakaXhyAmns 改写。 v1.0.1：manifest 域名清单补入现行流/封面 CDN fqm3u8.com 与 fqm3u8.vip（play 实回 m3u8 在 fqm3u8.com、个别封面在 fqm3u8.vip，原清单只有已不用的 fqm3u8.cc，宿主按清单放行会拦真流）",
-      "manifest": "https://raw.githubusercontent.com/xinghe-814/chajian-cangku/main/plugins-custom/com.idj.ext.xhy11.idjplugin"
-    },
-    {
       "id": "com.idj.ext.69vj",
       "name": "xvideos片库",
       "version": "1.0.1",
@@ -1415,24 +1406,6 @@
       "adult": true,
       "description": "",
       "manifest": "https://raw.githubusercontent.com/xinghe-814/chajian-cangku/main/plugins-custom/com.idj.bundled.91duanju.idjplugin"
-    },
-    {
-      "id": "com.idj.bundled.xiaohuangya",
-      "name": "小黄鸭",
-      "version": "1.0.2",
-      "type": "video",
-      "adult": true,
-      "description": "",
-      "manifest": "https://raw.githubusercontent.com/xinghe-814/chajian-cangku/main/plugins-custom/com.idj.bundled.xiaohuangya.idjplugin"
-    },
-    {
-      "id": "com.idj.bundled.xingseba",
-      "name": "杏色吧",
-      "version": "1.0.1",
-      "type": "video",
-      "adult": true,
-      "description": "",
-      "manifest": "https://raw.githubusercontent.com/xinghe-814/chajian-cangku/main/plugins-custom/com.idj.bundled.xingseba.idjplugin"
     },
     {
       "id": "com.idj.ext.heitaodj",
