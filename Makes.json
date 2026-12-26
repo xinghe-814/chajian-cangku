@@ -798,10 +798,10 @@
     {
       "id": "com.idj.ext.chengguo",
       "name": "橙果短剧",
-      "version": "1.0.5",
+      "version": "1.0.6",
       "type": "shortdrama",
       "adult": true,
-      "description": "橙果短剧(chengguodj)：橙果原创/AI短剧/真人短剧/AI魔改/AI漫剧 5 条线路 + 15 个题材标签，关键词搜索与翻页；站点接口响应是 AES 加密的，插件内解密后直取 m3u8 播放列表。封面走站点自己的图片代理（原图是加密封面，直连显示不出来）。简介首行带频道信息。更多片源与插件更新见 TG 频道〖多多纯净软件分享〗@yydsys。；v1.0.2：play() 集号解析兼容 id/episodeId 两种顺序（修每集都播第 1 集），集号去前导 0（接口不认 013），分片/key 白名单补 doudou520、zhixunkeji。",
+      "description": "橙果短剧(chengguodj)：橙果原创/AI短剧/AI漫剧/AI魔改 4 个栏目 + 15 个题材标签，关键词搜索与翻页；站点接口响应是 AES 加密的，插件内解密后直取 m3u8 播放列表。封面走站点自己的图片代理（原图是加密封面，直连显示不出来）。简介首行带频道信息。更多片源与插件更新见 TG 频道〖多多纯净软件分享〗@yydsys。；v1.0.2：play() 集号解析兼容 id/episodeId 两种顺序（修每集都播第 1 集），集号去前导 0（接口不认 013），分片/key 白名单补 doudou520、zhixunkeji。",
       "manifest": "https://raw.githubusercontent.com/xinghe-814/chajian-cangku/main/plugins-custom/com.idj.ext.chengguo.idjplugin"
     },
     {
@@ -1500,7 +1500,7 @@
     {
       "id": "com.idj.ext.dj51",
       "name": "51短剧",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "type": "shortdrama",
       "adult": true,
       "description": "51短剧（51djweb.com）：51原创 / AI成人短剧 / AI成人漫剧 / AI换脸 / AI魔改，游客免费，播放走站方 /api/videos/:id/play 签名 HLS。注意：全站内容均为 AI 生成，不是真人实拍。",
