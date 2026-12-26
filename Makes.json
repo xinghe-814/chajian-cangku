@@ -796,15 +796,6 @@
       "description": "小唐短剧（bikamanhuaapp.com）：最新/排行榜/全部视频/26 个题材分类，关键词搜索；详情选集直取每集 m3u8（AES-128 HLS）。"
     },
     {
-      "id": "com.idj.ext.jack20",
-      "name": "後宮電影院",
-      "version": "1.0.0",
-      "type": "video",
-      "adult": true,
-      "description": "後宮電影院（xvideos 聚合）。10 个分类与内置蜘蛛硬编码表 1:1，且与站点现行导航（标签云/菜单）逐项核对一致：最新影片加日本無碼/歐美短片/國語長片/日本有碼/卡通短片/其它短片/其他長片/卡通長片/歐美長片；列表页 <article data-post-id> 卡片正则直取、详情页 player-x.php 的 base64 令牌解出 xvideos 嵌入地址、播放时现抓嵌入页取 setVideoHLS/setVideoUrlHigh/setVideoUrlLow 直链（HLS 线与 MP4 线双线路），照原蜘蛛 1:1 复刻。由内置 jar 蜘蛛 ZakaJack20Amns 改写。",
-      "manifest": "https://idjsrc.web.zaka.live/packages/com.idj.ext.jack20.idjplugin"
-    },
-    {
       "id": "com.idj.bundled.xiaokonglong",
       "name": "恐龙短剧",
       "manifest": "https://raw.githubusercontent.com/xinghe-814/chajian-cangku/main/plugins-custom/com.idj.bundled.xiaokonglong.idjplugin",
@@ -812,24 +803,6 @@
       "adult": true,
       "version": "1.0.19",
       "description": "恐龙短剧：真人短剧 387 部全库，24 个题材频道，封面托管不失效，播放走明文 mp4 直链。"
-    },
-    {
-      "id": "com.idj.bundled.douyinship",
-      "name": "抖阴视频",
-      "manifest": "https://raw.githubusercontent.com/xinghe-814/chajian-cangku/main/plugins-custom/com.idj.bundled.douyinship.idjplugin",
-      "type": "video",
-      "adult": true,
-      "version": "1.0.18",
-      "description": "抖阴视频：MacCMS 成人影片库；8 分类 /index.php/vod/type/id/{1-8}.html，每页 24 条，分页 /page/{p}.html；详情 /index.php/vod/detail/id/{n}.html 单集；播放页 player_aaaa JSON 的 kjbwhcnao.com m3u8（无加密、不带 Referer 也 200）。站内搜索坏了（任何词都 500），不提供搜索。"
-    },
-    {
-      "id": "com.iduanju.video.thdh",
-      "name": "探花视频",
-      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/official74/thdh.idjplugin?v=1.0.2",
-      "type": "video",
-      "adult": true,
-      "version": "1.0.2",
-      "description": ""
     },
     {
       "id": "com.idj.ext.wsyzy",
@@ -875,15 +848,6 @@
       "adult": true,
       "description": "橙果短剧(chengguodj)：橙果原创/AI短剧/真人短剧/AI魔改/AI漫剧 5 条线路 + 15 个题材标签，关键词搜索与翻页；站点接口响应是 AES 加密的，插件内解密后直取 m3u8 播放列表。封面走站点自己的图片代理（原图是加密封面，直连显示不出来）。简介首行带频道信息。更多片源与插件更新见 TG 频道〖多多纯净软件分享〗@yydsys。；v1.0.2：play() 集号解析兼容 id/episodeId 两种顺序（修每集都播第 1 集），集号去前导 0（接口不认 013），分片/key 白名单补 doudou520、zhixunkeji。",
       "manifest": "https://raw.githubusercontent.com/xinghe-814/chajian-cangku/main/plugins-custom/com.idj.ext.chengguo.idjplugin"
-    },
-    {
-      "id": "com.idj.ext.huai",
-      "name": "欢爱",
-      "version": "1.0.0",
-      "type": "video",
-      "adult": true,
-      "description": "欢爱。17 个分类与站导航一致，接口自动注册取令牌，列表/详情/搜索走站点 JSON 接口；播放先验试看，短预告时按原 py 流程领邀请奖励购片解锁完整版。由内置 py 蜘蛛改写。",
-      "manifest": "https://idjsrc.web.zaka.live/packages/com.idj.ext.huai.idjplugin"
     },
     {
       "id": "com.idj.bundled.tangtoutiao",
@@ -952,29 +916,6 @@
       "description": "熟妇天堂视频（苹果 CMS，28 个分类，列表/详情/搜索/播放；HLS AES-128 加密流由播放器原生解密）",
       "type": "video",
       "adult": true
-    },
-    {
-      "id": "com.idj.bundled.avjb",
-      "name": "爱薇社区",
-      "manifest": "https://raw.githubusercontent.com/xinghe-814/chajian-cangku/main/plugins-custom/com.idj.bundled.avjb.idjplugin",
-      "type": "video",
-      "adult": true,
-      "version": "1.0.19",
-      "description": "爱薇社区（avjb.com）：国产/日本/动漫 AV，KVS 站；播放调详情页 CSRF + /player/spped.php 拿三条签名线路（480p/1080p HLS）；只列免费片（最新走站方免费筛选，分类/搜索过滤门控卡），有免费片的分类在前、没免费片的 9 个分类放最后。",
-      "integrity": {
-        "files": {
-          "avjb.js": "sha256-ETtR8ljpt41padbjd6tRARRJeXhPIkeTAga8kv7zKZ8="
-        }
-      }
-    },
-    {
-      "id": "com.idj.ext.aida3",
-      "name": "爱豆",
-      "version": "1.0.3",
-      "type": "video",
-      "adult": true,
-      "description": "【本插件由TG频道〖多多纯净软件分享〗提供，频道号@yydsys】\n\n爱豆（aida3）：国产 / 传媒 / 日韩 / 欧美 / 动漫 / 免费专区六个分区，热门推荐、最近更新、视频精选三档排序，关键词搜索。站点的数据通道本身带加密，插件里已经把这一层处理掉；取流给 HLS 线路，免费区带解密密钥、VIP 区是明文切片。",
-      "manifest": "https://idjsrc.web.zaka.live/packages/com.idj.ext.aida3.idjplugin"
     },
     {
       "id": "com.idj.ext.fanhaozy",
