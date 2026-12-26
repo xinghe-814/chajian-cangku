@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "plugins": [
     {
       "id": "com.idj.ext.18av",
@@ -281,11 +281,11 @@
     {
       "id": "com.idj.ext.javmix",
       "name": "Javmix",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "type": "video",
       "adult": true,
-      "description": "【本插件由TG频道〖多多纯净软件分享〗提供，频道号@yydsys】\n\nJavmix（javmix.tv）：日系 AV 站，エロ動画 / モザイク除去 / 素人投稿 / 急上昇 / 人気 五个分区，关键词搜索、翻页都支持。列表和详情直接读页面，取流是解站点自己的打包线路参数、拿到带签名的 m3u8 直连播放，不中转。\n\n每部片子有多条线路（VS / MI / ST / DM），默认自动挑最稳的一条；某条卡住就退回详情页，插件会自动换下一条。",
-      "manifest": "https://idjsrc.web.zaka.live/packages/com.idj.ext.javmix.idjplugin"
+      "description": "【本插件由TG频道〖多多纯净软件分享〗提供，频道号@yydsys】\n\nJavmix（javmix.tv）：日系 AV 站，エロ動画 / モザイク除去 / 素人投稿 / 急上昇 / 人気 五个分区，关键词搜索、翻页都支持。列表和详情直接读页面，取流是解站点自己的打包线路参数、拿到带签名的 m3u8 直连播放，不中转。\n\n每部片子有多条线路（lplaygo 直连优先，其余 VS / MI / ST / DM 备用），默认自动挑最稳的一条；某条卡住就退回详情页，插件会自动换下一条。",
+      "manifest": "https://raw.githubusercontent.com/xinghe-814/chajian-cangku/main/plugins-custom/com.idj.ext.javmix.idjplugin"
     },
     {
       "id": "com.idj.ext.jkunzy",
@@ -531,15 +531,6 @@
       "description": "xbook小说（xbookcn.net）只读源：长篇目录、短篇 8 分类、双站搜索、详情、目录与正文；长篇按 label 目录分章，短篇一帖一篇",
       "type": "novel",
       "adult": true
-    },
-    {
-      "id": "com.idj.bundled.xnxx",
-      "name": "XNXX",
-      "manifest": "https://idjsrc.web.zaka.live/packages/com.idj.bundled.xnxx.idjplugin",
-      "type": "video",
-      "adult": true,
-      "version": "1.1.2",
-      "description": "XNXX 视频"
     },
     {
       "id": "com.eric.idj.xvideos",
@@ -889,15 +880,6 @@
       "adult": false,
       "version": "1.0.2",
       "description": ""
-    },
-    {
-      "id": "com.idj.ext.kankux",
-      "name": "看裤X",
-      "version": "1.0.0",
-      "type": "video",
-      "adult": true,
-      "description": "看裤X（kankux.com）。分类与原 py 1:1：站点导航动态解析（不到 50 个合并首页导航、再回退原 py 写死的 75 个分类），屏蔽集 {14, 76} 照搬过滤后按编号排序，home 首位加「全部」共 76 项。HTML 正则解析列表/详情/搜索，详情给全球/亚洲/中国大陆三条加速节点，播放页依次现取 m3u8 直链。由内置 py 蜘蛛改写。",
-      "manifest": "https://idjsrc.web.zaka.live/packages/com.idj.ext.kankux.idjplugin"
     },
     {
       "id": "com.idj.ext.duanjuhe",
