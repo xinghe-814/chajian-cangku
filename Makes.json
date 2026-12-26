@@ -40,15 +40,6 @@
       "author": "Eric"
     },
     {
-      "id": "com.idj.bundled.tx634",
-      "name": "634影视",
-      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/official74/com.idj.bundled.tx634.idjplugin?v=1.1.3",
-      "type": "video",
-      "adult": true,
-      "version": "1.1.3",
-      "description": ""
-    },
-    {
       "id": "com.idj.ext.6789ysw",
       "name": "6789影视",
       "version": "1.0.0",
@@ -101,15 +92,6 @@
       "adult": true,
       "description": "AiJav（www.a-ijav.com）。单一分类「免费视频」（与原 py 一致），数据走加密 JSON 接口（参数签名 + AES-256-CBC 加密请求、响应信封解密），播放为 getVideoUrl 接口现取 HLS 直链。由内置 py 蜘蛛改写。",
       "manifest": "https://idjsrc.web.zaka.live/packages/com.idj.ext.aijav.idjplugin"
-    },
-    {
-      "id": "com.idj.ext.avyanjiuyuan",
-      "name": "AV研究院",
-      "version": "1.0.0",
-      "type": "video",
-      "adult": true,
-      "description": "AV研究院（avyan2026.lol）。13 个分类，MacCMS HTML 直出，播放页内嵌 player_aaaa JSON 现取 m3u8 直链播放。由内置 py 蜘蛛改写。",
-      "manifest": "https://idjsrc.web.zaka.live/packages/com.idj.ext.avyanjiuyuan.idjplugin"
     },
     {
       "id": "com.iduanju.hp.cosplaytele",
@@ -306,15 +288,6 @@
       "manifest": "https://idjsrc.web.zaka.live/packages/com.idj.ext.javmix.idjplugin"
     },
     {
-      "id": "com.idj.ext.javzw",
-      "name": "Jav中文",
-      "version": "1.0.0",
-      "type": "video",
-      "adult": true,
-      "description": "Jav中文（javzw.cyou）。分类由站点接口实时返回（仅 video 模块，与原 py 一致），列表/详情/搜索走 AES 加密 JSON 接口，播放为详情现取的 HLS 直链。由内置 py 蜘蛛改写。",
-      "manifest": "https://idjsrc.web.zaka.live/packages/com.idj.ext.javzw.idjplugin"
-    },
-    {
       "id": "com.idj.ext.jkunzy",
       "name": "jkun资源",
       "version": "1.0.0",
@@ -421,15 +394,6 @@
       "adult": true,
       "description": "ONE一个：成人影片库；接口 POST /v2.5/bootstrap 取 token，列表按月聚合 discovery，详情 article/detail，播放 video_download 的 MP4 直链（多线路，H.265）。",
       "manifest": "https://idjsrc.web.zaka.live/packages/com.idj.bundled.one.idjplugin"
-    },
-    {
-      "id": "com.idj.ext.pachub",
-      "name": "PacHub",
-      "version": "1.0.0",
-      "type": "video",
-      "adult": true,
-      "description": "PacHub（pachub.net）。23 个分类（与原 py 完全一致），接口列表、详情页 og 信息与 stream 接口取 m3u8 直链播放。由内置 py 蜘蛛改写。",
-      "manifest": "https://idjsrc.web.zaka.live/packages/com.idj.ext.pachub.idjplugin"
     },
     {
       "id": "com.iduanju.hp.pixibb",
@@ -767,15 +731,6 @@
       "adult": true,
       "version": "1.0.17",
       "description": "多读短剧（duodutek 接口）：甜宠/逆袭/热血/现代/古代五个分类，列表与分集走接口，播放取直链 m3u8；站内没有搜索。"
-    },
-    {
-      "id": "com.idj.ext.dadizy",
-      "name": "大地资源",
-      "version": "1.0.0",
-      "type": "video",
-      "adult": true,
-      "description": "大地资源（dadiapi.com）。MacCMS 资源接口站（JSON 主、XML 备），分类由接口动态给出（29 个，与原 py 同一套旗标过滤：游戏/棋牌/博彩/彩票/赌类分类剔除），列表/详情/搜索走 ac=list/detail 接口，播放为 vod_play_url 直链 m3u8。由内置 py 蜘蛛改写。",
-      "manifest": "https://idjsrc.web.zaka.live/packages/com.idj.ext.dadizy.idjplugin"
     },
     {
       "id": "com.idj.ext.nvku",
