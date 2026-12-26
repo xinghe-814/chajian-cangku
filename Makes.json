@@ -1496,6 +1496,15 @@
       "adult": true,
       "description": "柚子短剧（youzidj.com）：AI短剧 / AI换脸 / AI成人视频，游客免费，播放走站方授权接口（访客会话 + playback 授权）。注意：全站内容均为 AI 生成，不是真人实拍。",
       "manifest": "https://raw.githubusercontent.com/xinghe-814/chajian-cangku/main/plugins-custom/com.idj.ext.youzi.idjplugin"
+    },
+    {
+      "id": "com.idj.ext.dj51",
+      "name": "51短剧",
+      "version": "1.0.0",
+      "type": "shortdrama",
+      "adult": true,
+      "description": "51短剧（51djweb.com）：51原创 / AI成人短剧 / AI成人漫剧 / AI换脸 / AI魔改，游客免费，播放走站方 /api/videos/:id/play 签名 HLS。注意：全站内容均为 AI 生成，不是真人实拍。",
+      "manifest": "https://raw.githubusercontent.com/xinghe-814/chajian-cangku/main/plugins-custom/com.idj.ext.dj51.idjplugin"
     }
   ]
 }
