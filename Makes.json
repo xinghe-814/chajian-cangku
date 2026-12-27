@@ -1509,7 +1509,7 @@
   {
    "id": "com.baiqi.maiyouxlive",
    "name": "欲火聚合直播",
-   "version": "1.0.0",
+   "version": "1.0.1",
    "type": "live",
    "adult": true,
    "description": "欲火聚合直播：130 个直播平台聚合，房间列表与直播流经自有域名双线转发（FLV/m3u8），全免费无账号。原 HGHubX 插件改写。",
