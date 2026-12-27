@@ -1531,7 +1531,7 @@
   {
    "id": "com.cocoaview.huangdou",
    "name": "黄豆短剧",
-   "version": "1.0.0",
+   "version": "1.0.1",
    "type": "shortdrama",
    "adult": true,
    "description": "黄豆短剧：推荐 / 热播榜 / 限时免费 3 个频道，关键词搜索，剧集详情，免费集播放；VIP 集经第三方解析站解锁完整流（不是站方免费内容），无需登录，只做游客播放。本机 POST 验不了，播放以手机实测为准。",
