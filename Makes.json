@@ -1574,9 +1574,9 @@
       "description": "抖阴 douyin.net 全站：推荐流、最新上新、56 个题材分类、关键词搜索、黑料图文帖；两条 HLS 线路直连（分片 AES-128 加密，key 公开签名），访客模式。注意：站方封面是加密 .bnc 文件，插件不带封面，只显示标题；成人视频站，内容为真人实拍。"
     },
     {
-      "id": "zks01",
+      "id": "com.idj.ext.zks01",
       "name": "足控社",
-      "manifest": "https://raw.githubusercontent.com/xinghe-814/chajian-cangku/main/plugins-custom/zks01.idjplugin",
+      "manifest": "https://raw.githubusercontent.com/xinghe-814/chajian-cangku/main/plugins-custom/com.idj.ext.zks01.idjplugin",
       "type": "video",
       "adult": true,
       "version": "1.0.0",
