@@ -1543,8 +1543,8 @@
       "manifest": "https://raw.githubusercontent.com/xinghe-814/chajian-cangku/main/plugins-custom/me.kankanya.video.idjplugin",
       "type": "video",
       "adult": false,
-      "version": "1.0.0",
-      "description": "看看鸭：主流影视聚合（电影 / 剧集 / 综艺 / 动漫），6 个域名线路、多线路播放（HLS，含自营/FF/LZ/BF/YZ 等线路，自动探活选优）、地区/题材/年份分类与关键词搜索；访客模式。注意：站方有防火墙人机验证，插件会先尝试完成站方自己的 robot.php 验证握手再重试，验证仍不通过时会明确报错、请稍后重试；播放地址来自站方解析接口，不在本机预取验证，以手机播放为准。"
+      "version": "1.0.1",
+      "description": "看看鸭：主流影视聚合（电影 / 剧集 / 综艺 / 动漫），6 个域名线路、多线路播放（HLS，含自营/FF/LZ/BF/YZ 等线路，自动探活选优）、地区/题材/年份分类与关键词搜索；访客模式。注意：站方有防火墙人机验证，插件会先尝试完成站方自己的 robot.php 验证握手再重试，验证仍不通过时会明确报错、请稍后重试；播放地址来自站方解析接口，不在本机预取验证，以手机播放为准。 1.0.1：分类由 20 个补到 78 个——新增热榜及电影/剧集/综艺/动漫的题材与地区筛选（按站内 /show/ 筛选项逐项实测：只保留有内容的，站内筛选项里 50 个组合实测为空未加；动漫“萝莉”“校园”两类未加）。"
     },
     {
       "id": "com.liz007.drama",
@@ -1552,7 +1552,7 @@
       "manifest": "https://raw.githubusercontent.com/xinghe-814/chajian-cangku/main/plugins-custom/com.liz007.drama.idjplugin",
       "type": "shortdrama",
       "adult": true,
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "荔枝短剧：荔枝原创/精选、分类、榜单、标签、网黄博主与心愿广场，HLS 播放；访客模式，仅列网页可播的免费集数，后续集数需登录/金币解锁。注意：站方自称荔枝AI（AI短剧/AI漫剧），内容为 AI 生成、不是真人实拍；本站与 2026-12-26 已建又删的 liz01.com 插件是同一站，2026-12-26 曾建又删，2026-12-28 他决定传。"
     },
     {
@@ -1570,8 +1570,8 @@
       "manifest": "https://raw.githubusercontent.com/xinghe-814/chajian-cangku/main/plugins-custom/com.zaka.douyin-net.idjplugin",
       "type": "video",
       "adult": true,
-      "version": "1.0.0",
-      "description": "抖阴 douyin.net 全站：推荐流、最新上新、56 个题材分类、关键词搜索、黑料图文帖；两条 HLS 线路直连（分片 AES-128 加密，key 公开签名），访客模式。注意：站方封面是加密 .bnc 文件，插件不带封面，只显示标题；成人视频站，内容为真人实拍。"
+      "version": "1.0.1",
+      "description": "抖阴 douyin.net 全站：推荐流、最新上新、56 个题材分类、关键词搜索、黑料图文帖；两条 HLS 线路直连（分片 AES-128 加密，key 公开签名），访客模式。注意：站方封面是加密 .bnc 文件，插件不带封面，只显示标题；成人视频站，内容为真人实拍。 1.0.1：封面已修——站方 .bnc 封面为 AES-128-ECB 密文，密钥取站方 /system/info 的 img_key（2026-12-28 实测 525202f9149e061d），每张封面挂 coverTransform 由 App 解密；img_key 每次调用前后台密封刷新，失败则用内置密钥；分类 56 个不变。"
     },
     {
       "id": "com.idj.ext.zks01",
@@ -1579,8 +1579,8 @@
       "manifest": "https://raw.githubusercontent.com/xinghe-814/chajian-cangku/main/plugins-custom/com.idj.ext.zks01.idjplugin",
       "type": "video",
       "adult": true,
-      "version": "1.0.0",
-      "description": "足控社 20521.zks01.shop：真人实拍足控成人视频，7 个频道（国产/日本/韩国/欧美/亚洲/动漫/试看）、站内搜索、详情与 HLS 播放；播放走广场公开 VIP 账号取流，无可用账号时报 VIP 解锁。注意：站方封面是加密文件，插件不带可用封面，只显示标题；接口偏慢，偶尔超时请重试。"
+      "version": "1.0.1",
+      "description": "足控社 20521.zks01.shop：真人实拍足控成人视频，7 个频道（国产/日本/韩国/欧美/亚洲/动漫/试看）、站内搜索、详情与 HLS 播放；播放走广场公开 VIP 账号取流，无可用账号时报 VIP 解锁。注意：站方封面是加密文件，插件不带可用封面，只显示标题；接口偏慢，偶尔超时请重试。 1.0.1：站方接口偶有挂起无响应，请求失败自动重试一次（读接口，无副作用）；分类 7 个不变。"
     }
   ]
 }
